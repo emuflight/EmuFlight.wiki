@@ -8,9 +8,9 @@
 
 # Frequently Asked Questions
 
+ - [Are you Helio/ButterFlight?](PID-Tuning-Guide)
  - [32k](32k)
- - [What makes EmuFlight different?](Frequently-Asked-Questions)
- - [Why use EmuFlight?](PID-Tuning-Guide)
+ - [IMUF](Frequently-Asked-Questions)
 
 # Release Notes
 
