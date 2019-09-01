@@ -1,4 +1,4 @@
-# [Home](https://github.com/emuflight/EmuFlight-Butter-Varient/wiki)
+# [Home](https://github.com/emuflight/EmuFlight-Butter-Varient/wiki/EmuFlight)
 
 # Getting Started
 
