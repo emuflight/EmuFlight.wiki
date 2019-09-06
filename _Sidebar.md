@@ -18,8 +18,18 @@
 
 # Tuning Help
 
+ - [Pt1 or Biquad?](Pt1 or Biquad)
+ - [IMUF](IMUF)
+
 # Unique EmuFlight Features
 
+ - [Helio Filtering](Helio-Filtering)
+ - [i_decay](i_decay)
+ - [TPA](TPA)
+ - [Emu Boost](Emu-Boost)
+
 # EmuFlight Defaults
+ - [Tiny Whoops](Tiny-Whoops)
+ - [5 Inch](5-Inch)
 
 
