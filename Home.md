@@ -1,1 +1,1 @@
-Welcome to the EmuFlight-Butter-Varient wiki!
+Welcome to the wiki for the greatest flight controller software available for both racing and freestyle drones.
