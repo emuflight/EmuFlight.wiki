@@ -18,9 +18,9 @@
 
 # Tuning Help
 
- - [Pt1 or Biquad?](Pt1 or Biquad)
+ - [Pt1 or Biquad?](Pt1-or-Biquad)
  - [IMUF](IMUF)
- - [Pt1 or Biquad?](Pt1 or Biquad)
+
 # Unique EmuFlight Features
 
  - [Helio Filtering](Helio-Filtering)
