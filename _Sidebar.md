@@ -18,7 +18,7 @@
 
 # Tuning Help
 
- - [Pt1 or Biquad?](Pt1 or Biquad)
+ - [Pt1 or Biquad](Pt1 or Biquad)
  - [IMUF](IMUF)
 
 # Unique EmuFlight Features
