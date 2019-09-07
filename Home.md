@@ -20,10 +20,6 @@ or
 After Flashing but before configuring do the CLI Dump then Copy/paste this into a Text file named with V#. Then on next update do this again to a new text file.
 This allows you to check for differences by either manually compared the two text files or by using an Difference option in a text editor. NotePad++ is one such editor with a good difference feature.
 
-* Note that Default settings as well as CLI commands may change from one Version to the next. We try to list these under the Version Release Notes but not always get them all. a method to use to keep track of changes and to check these yourself is:
-After Flashing but before configuring do the CLI Dump then Copy/paste this into a Text file named with V#. Then on next update do this again to a new text file.
-This allows you to check for differences by either manually compared the two text files or by using an Difference option in a text editor. NotePad++ is one such editor with a good difference feature.
-
 ## Firmware Releases
 Releases can be found here: [https://github.com/emuflight/EmuFlight-Butter-Varient/releases](https://github.com/emuflight/EmuFlight-Butter-Varient/releases) or downloaded from configurator. Also check the Upgrading List to the Right for Release Notes and other Details on the various Versions.
 
