@@ -1,6 +1,7 @@
 ![](/emuflight/EmuFlight-Butter-Varient/raw/Main/docs/assets/images/EmuFlight.png)
 
 # Welcome to the Emuflight Wiki
+Welcome to the wiki for the greatest flight controller software available for both racing and freestyle drones.
 
 **New to EmuFlight and just want to get started? See the [Installation Section](https://github.com/emuflight/EmuFlight-Butter-Varient/wiki/Installing-EmuFlight).**
 
