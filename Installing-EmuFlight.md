@@ -6,6 +6,8 @@ Select Target and Version in the upper left corner. Press "Load Firmware [Online
   2. Load local firmware.   
  Press the "Load firmware [Local]" button, you can now browse to the folder you have the local EmuFlight firmware file. Select the correct firmware hex-file matching your Flight Controller. 
 
+![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/emuconfig.png)
+
 Leaving all options unchecked ** (defaults) press "Flash firmware".  The Configuration tool should now erase the target and flash the selected firmware to your Flight controller. All this assumes you have the correct drivers etc setup correctly, read further on for details.
 
 **If you are having trouble connecting to your flight controller:**
