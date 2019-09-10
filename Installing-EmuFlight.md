@@ -38,7 +38,7 @@ A extra few steps are needed in the case of the Helio Spring and Stix F10 boards
 ***
 
 
-**If you are having trouble connecting to your flight controller:**
+**If you are having trouble connecting to your flight controller, please take a look at this video:**
 
 [![](https://img.youtube.com/vi/m4ygG6Y5zXI/0.jpg)](https://www.youtube.com/watch?v=m4ygG6Y5zXI)
 
