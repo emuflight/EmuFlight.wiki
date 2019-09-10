@@ -15,7 +15,28 @@ Leaving all options unchecked ** (defaults) press "Flash firmware".  The Configu
 A extra few steps are needed in the case of the Helio Spring and Stix F10 boards.
 
 1. Download The IMU-F Updater Tool and extract the contents of the zip file to your computer.
-2. 
+2. Open the .exe file
+3. Type or select COM port and hit Connect, you should be presented with information on the board and IMU-F version.
+
+![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/imuf_flashing_3.png)
+
+4. Download the latest IMU-F firmware then hit Select firmware
+
+![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/imuf_flashing_4.png) 
+
+5. Leave 'Original HELIO Firmware' unchecked and hit Flash Firmware.
+
+![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/imuf_flashing_5.png)
+
+6. You should be presented with the status text on the left updating. Wait until this is finished and a prompt will appear stating that you have been disconnected from the port. Hit OK and the Updater will close automatically.
+
+![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/imuf_flashing_6.png)
+
+**Congratulations! You have updated your IMU-F firmware**
+
+
+***
+
 
 **If you are having trouble connecting to your flight controller:**
 
