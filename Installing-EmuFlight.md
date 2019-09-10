@@ -34,9 +34,7 @@ A extra few steps are needed in the case of the Helio Spring and Stix F10 boards
 
 **Congratulations! You have updated your IMU-F firmware**
 
-
-***
-
+## Troubleshooting
 
 **If you are having trouble connecting to your flight controller, please take a look at this video:**
 
