@@ -7,5 +7,7 @@ What features does EmuFlight have that Betaflight does not?
 * i_decay (unique way of handling iterm building during quick moves)
 * EmuBoost and Boost Limit (similar to feedforward but retaining a more organic feel, also EmuBoost and Feathered PIDs have a happy relationship)
 * EmuFlight uses different methods to calculate dterm filtering than Betaflight (tuning dterm and dterm filters remains easier than before)
+* TPA is split into p, i and d 
+* TPA can be a boosting factor now especially useful in conjunction with the iterm* 
 * AKK VTX hack on each build (no longer the need to download a special branch for this!)
 * This list keeps growing!
