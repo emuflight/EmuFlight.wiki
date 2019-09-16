@@ -9,6 +9,6 @@ What features does EmuFlight have that Betaflight does not?
 * EmuFlight uses different methods to calculate dterm filtering than Betaflight (tuning dterm and dterm filters remains easier than before)
 * GPS has been updated to allow for a sort of geofencing to make flying in French regions legal
 * TPA is split into p, i and d 
-* TPA can be a boosting factor now especially useful in conjunction with the iterm* 
+* TPA can be a boosting factor now especially useful in conjunction with the iterm
 * AKK VTX hack on each build (no longer the need to download a special branch for this!)
 * This list keeps growing!
