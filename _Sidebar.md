@@ -3,12 +3,12 @@
 # Getting Started
 
  - [Installation](Installing-EmuFlight)
- - [What makes EmuFlight different?](Frequently-Asked-Questions)
- - [Why use EmuFlight?](PID-Tuning-Guide)
+ - [What makes EmuFlight different?](What-makes-EmuFlight-different%3F)
+ - [Why use EmuFlight?](Why-use-EmuFlight)
 
 # Frequently Asked Questions
 
- - [Are you Helio/ButterFlight?](PID-Tuning-Guide)
+ - [Are you Helio/ButterFlight?](Are-you-Helio-or-ButterFlight%3F)
  - [32k](32k)
  - [IMUF](Frequently-Asked-Questions)
 
