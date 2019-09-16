@@ -4,11 +4,11 @@ EmuFlight is a fork of ButterFlight that has had many additions making it worthy
 What features does EmuFlight have that Betaflight does not? 
 * Feathered PIDs (previously Buttered PIDs, calculating the dterm using measurement which is smoother)
 * IMUF filtering on all flight controllers
-* i_decay (unique way of handling iterm building during quick moves)
-* EmuBoost and Boost Limit (similar to feedforward but retaining a more organic feel, also EmuBoost and Feathered PIDs have a happy relationship)
-* EmuFlight uses different methods to calculate dterm filtering than Betaflight (tuning dterm and dterm filters remains easier than before)
+* i_decay (unique way of handling iTerm building during quick moves)
+* EmuBoost and BoostLimit (similar to FeedForward, but retaining with a more organic feel. Also EmuBoost and Feathered PIDs have a happy relationship)
+* EmuFlight uses different methods to calculate dTerm filtering than Betaflight (tuning dTerm and dTerm filters remains easier than before)
 * GPS has been updated to allow for a sort of geofencing to make flying in French regions legal
-* TPA is split into p, i and d 
-* TPA can be a boosting factor now especially useful in conjunction with the iterm
+* TPA is split into kP, kI and kD
+* TPA can be a boosting factor now. Especially useful in conjunction with the iTerm
 * AKK VTX hack on each build (no longer the need to download a special branch for this!)
 * This list keeps growing!
