@@ -4,7 +4,7 @@
 
  - [Installation](Installing-EmuFlight)
  - [What makes EmuFlight different?](What-makes-EmuFlight-different%3F)
- - [Why use EmuFlight?](Why-use-EmuFlight)
+ - [Why use EmuFlight?](Why-use-EmuFlight%3F)
 
 # Frequently Asked Questions
 
