@@ -5,7 +5,7 @@ What features does EmuFlight have that Betaflight does not?
 * Feathered PIDs (previously Buttered PIDs, calculating the dterm using measurement which is smoother)
 * IMUF filtering on all flight controllers
 * i_decay (unique way of handling iTerm building during quick moves)
-* EmuBoost and BoostLimit (similar to FeedForward, but retaining with a more organic feel. Also EmuBoost and Feathered PIDs have a happy relationship)
+* EmuBoost and BoostLimit (creates an enhanced nonlinear pid controller (better noise handling when tuned) changes stick feel more organically than feedforward)
 * EmuFlight uses different methods to calculate dTerm filtering than Betaflight (tuning dTerm and dTerm filters remains easier than before)
 * GPS has been updated to allow for a sort of geofencing to make flying in French regions legal
 * TPA is split into kP, kI and kD
