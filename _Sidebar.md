@@ -10,7 +10,7 @@
 
  - [Are you Helio/ButterFlight?](Are-you-Helio-or-ButterFlight%3F)
  - [32k](32k)
- - [IMUF](Frequently-Asked-Questions)
+ - [IMUF](IMUF)
 
 # Release Notes
 
