@@ -3,8 +3,8 @@ In EmuFlight the TPA works completely differently than in BetaFlight. TPA in Emu
 
 Defaults for tpa are:
 
-tpa_rate_p 0.65
-tpa_rate_i 1.25
-tpa_rate_d 0.5
+* **TPA P: 0.65**
+* **TPA I: 1.25**
+* **TPA D: 0.5**
 
 ![](/emuflight/EmuFlight-Butter-Varient/raw/Main/docs/Screenshots/EMUF-TPA.png)
