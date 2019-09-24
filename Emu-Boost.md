@@ -1,5 +1,5 @@
 ### EmuBoost
-EmuBoost is similar to FeedForward. EmuBoost has one huge advantage to FeedForward. While FeedForward causes issues when paired with Feathered PIDs EmuBoost is quite happy being run with Feathered PIDs. This is something that many racing pilots are appreciative of. One way that EmuBoost has been described is a more organic feeling FeedForward.
+EmuBoost is similar to FeedForward in that it changes your stick feel. EmuBoost has one huge advantage to FeedForward. While FeedForward causes issues when paired with Feathered PIDs EmuBoost is quite happy being run with Feathered PIDs. This is something that many racing pilots are appreciative of. One way that EmuBoost has been described is a more organic feeling FeedForward.
 
 ### How does EmuBoost work?
 EmuBoost is a boost to the error used in calculating your pterm and iterm. This means that your moves will be more aggressive when running a high EmuBoost. Small craft like whoops are quite happy running an EmuBoost of almost 1000! 
