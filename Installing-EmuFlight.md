@@ -12,7 +12,7 @@ Leaving all options unchecked ** (defaults) press "Flash firmware".  The Configu
 
 ## Helio Spring/Strix F10
 
-A extra few steps are needed in the case of the Helio Spring and Stix F10 boards after flashing the firmware in the steps above.
+A extra few steps are needed in the case of the Helio Spring and Strix F10 boards after flashing the firmware in the steps above.
 
 1. Download The [IMU-F Updater Tool](https://github.com/emuflight/imu-f/releases/download/RC9b/HELIO-IMU-F-Updater.zip) and extract the contents of the zip file to your computer.
 2. Open the .exe file
