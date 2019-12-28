@@ -25,11 +25,11 @@
 
  - [Helio Filtering](Helio-Filtering)
  - [i_decay](i_decay)
- - [TPA](TPA)
  - [Emu Boost](Emu-Boost)
+ - [TPA](TPA)
+ - [SPA](SPA)
 
-# EmuFlight Defaults
- - [Tiny Whoops](Tiny-Whoops)
- - [5 Inch](5-Inch)
+# EmuFlight Presets
+ - [Presets](Presets)
 
 
