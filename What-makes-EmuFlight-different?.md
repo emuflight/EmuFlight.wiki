@@ -11,4 +11,26 @@ What features does EmuFlight have that Betaflight does not?
 * TPA is split into kP, kI and kD
 * TPA can be a boosting factor now. Especially useful in conjunction with the iTerm
 * AKK VTX hack on each build (no longer the need to download a special branch for this!)
-* This list keeps growing!
+
+New in the 0.2.0-RC1 Milestone
+* Dropped F3 support
+* Community provided preset-tunes in the Configurator
+* Fixes to the IMUF filter for non-Helio FC
+* Updates to the IMUF filter for Helio FC New IMUF version 211, 213
+* NFE RacerMode (NotFastEnuf racermode is Angle-mode on roll axis only)
+* Cinematic Yaw (Whoop feature mixes roll and yaw based on pitch angle)
+* Changes to Feathered PIDS (Feathered PIDs now variable 0% to 100% and works with FeedForward)
+* Motor Output Limit
+* Stick Position Attenuation AKA SPA Rate (Similar to TPA but based on stick deflection instead of throttle)
+* Helio FC now have full use of the dynamic notch filter
+* Support for JESC Configurator
+* Ability to set the LPF filter for voltage and current (can now have quicker updating voltage readings)
+* Fixed yaw PIDsum limit
+* Improved telemetry causing PIDloop jitters
+* Dynamic Gyro LPF and Dynamic dTerm LPF (still experimental)
+* EmuBoost split into Pitch/Roll and Yaw (tune EmuBoost separately for yaw)
+
+Next unreleased & in-development Milestone
+* `smart_dterm_smoothing` (Smooths D near center stick)
+* `witchcraft` (Smooths dTerm over time; it may help remove bobble when D acts before P)
+* Full PID controller for angle-mode (previously P-only controller)
