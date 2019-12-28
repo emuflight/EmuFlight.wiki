@@ -10,7 +10,6 @@
 
  - [Are you Helio/ButterFlight?](Are-you-Helio-or-ButterFlight%3F)
  - [32k](32k)
- - [IMUF](IMUF)
 
 # Release Notes
 
@@ -32,4 +31,5 @@
 # EmuFlight Presets
  - [Presets](Presets)
 
-
+# Community Builds
+ - [Community Builds](Community-Builds)
