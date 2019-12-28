@@ -1,3 +1,3 @@
 ### Community Builds
 
-- [@FilThrillz 5"](/Community-Builds/FilThrillz/FilThrillz)
+- [@FilThrillz 5"](/EmuFlight/wiki/Community-Builds/FilThrillz/FilThrillz)
