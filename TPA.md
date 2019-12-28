@@ -6,5 +6,6 @@ Defaults for TPA are:
 * **TPA P: 0.65**
 * **TPA I: 1.25**
 * **TPA D: 0.5**
+* **TPA Breakpoint 1350**
 
 ![](/emuflight/EmuFlight-Butter-Varient/raw/Main/docs/Screenshots/EMUF-TPA.png)
