@@ -28,8 +28,5 @@
  - [TPA](TPA)
  - [SPA](SPA)
 
-# EmuFlight Presets
+# EmuFlight Community Presets
  - [Presets](Presets)
-
-# Community Builds
- - [Community Builds](Community-Builds)

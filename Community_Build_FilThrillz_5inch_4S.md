@@ -17,10 +17,4 @@ Spec:
 Reason behind tune:
 I tuned it this way to correlate to my flight style and stick feel. I didn't mess too much with pids and filtering because I've always thought that anything default is as close as you can get to a perfect flight experience out the box. I had my share of spending too much time tuning and not flying. I'd rather be spending more time flying than tuning. And thats my idea behind my tune.
 
-![Stella Build](Community-Builds/FilThrillz/53785460-2298716633501196-1969867513151881216-n.jpg)
-
-![PIDs](Community-Builds/FilThrillz/PIDS.png)
-
-![Rates](Community-Builds/FilThrillz/RATES.png)
-
-![Filters](Community-Builds/FilThrillz/FILTERS.png)
+![Stella Build](images/Community_Build_FilThrillz_5inch_4S.jpg)
