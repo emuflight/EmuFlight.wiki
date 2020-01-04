@@ -1,6 +1,8 @@
 ### @Skylion
 https://www.youtube.com/c/skylionfpv
 
+Preset Name (Helio): `Skylion 7 inch`
+
 Spec:
 - Prototype Floss Frame
 - Helio Spring
