@@ -8,7 +8,7 @@ Select Target and Version in the upper left corner. Press "Load Firmware [Online
 
 ![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/emuconfig.png)
 
-It is recommended to always save `diff` files of your flight controller settings, especially when upgrading between versions.  It is recommended to "Erase Flash" between major versions to avoid incompatible parameter values and to avoid CLI lock-up during the initial auto-complete cache building.
+It is recommended to always save `diff all` files of your flight controller settings, especially when upgrading between versions.  It is recommended to "Erase Flash" between major versions to avoid incompatible parameter values and to avoid CLI lock-up during the initial auto-complete cache building.
 
 Choose your firmware, then press "Flash Firmware".  The Configuration tool should now erase the target and flash the selected firmware to your Flight controller. All this assumes you have the correct drivers etc setup correctly, read further on for details.
 
