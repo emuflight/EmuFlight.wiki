@@ -1,13 +1,17 @@
 ### EmuBoost
-EmuBoost is similar to FeedForward in that it changes your stick feel. EmuBoost has one huge advantage to FeedForward. While FeedForward causes issues when paired with Feathered PIDs EmuBoost is quite happy being run with Feathered PIDs. This is something that many racing pilots are appreciative of. One way that EmuBoost has been described is a more organic feeling FeedForward.
+EmuBoost is similar to FeedForward in that it changes your stick feel. One way that EmuBoost has been described is a more organic feeling FeedForward.
+
+0.1.0: EmuBoost has one huge advantage to FeedForward. While FeedForward causes issues when paired with Feathered PIDs EmuBoost is quite happy being run with Feathered PIDs. This is something that many racing pilots are appreciative of.
+
+0.2.0+: EmuBoost and FeedForward now work together graciously since we now have a combined PID controller.
 
 ### How does EmuBoost work?
-EmuBoost is a boost to the error used in calculating your pterm and iterm. This means that your moves will be more aggressive when running a high EmuBoost. Small craft like whoops are quite happy running an EmuBoost of almost 1000! 
+EmuBoost is a boost to the error used in calculating your pterm and iterm. This means that your moves will be more aggressive when running a high EmuBoost. Small craft like whoops are quite happy running an EmuBoost of almost 1000!
 
 ### Boost Limit
-The Boost Limit puts a limit on the EmuBoost which prevents the boost from becoming to aggressive and causing oscillations. The lower that the boost limit is the lower that the EmuBoost is allowed to grow to. 
+The Boost Limit puts a limit on the EmuBoost which prevents the boost from becoming to aggressive and causing oscillations. The lower that the boost limit is the lower that the EmuBoost is allowed to grow to.
 
 ### Tuning EmuBoost/Boost Limit
 EmuBoost is simply used for stick feel. If you would like a sharper response you can work at increasing your EmuBoost. If you run a large EmuBoost with a small Boost Limit the sticks will be very sharp at the start of movement changes. Stick feel from EmuBoost is a balance of EmuBoost and Boost Limit. An EmuBoost that is high with a Boost Limit that is high can cause oscillations. If EmuBoost is giving you oscillations lowering your Boost Limit will probably remove those oscillations.
 
-Tiny Whoops are usually happy running a EmuBoost of almost 1000 with a Boost Limit of 200 or more. This can really help lock in the sticks on a tiny whoop. 
+Tiny Whoops are usually happy running a EmuBoost of almost 1000 with a Boost Limit of 200 or more. This can really help lock in the sticks on a tiny whoop.
