@@ -19,6 +19,7 @@
 
  - [Pt1 or Biquad?](Pt1-or-Biquad)
  - [IMUF](IMUF)
+ - [RC Smoothing](RC-Smoothing)
 
 # Unique EmuFlight Features
 
