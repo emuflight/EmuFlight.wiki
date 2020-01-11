@@ -13,6 +13,7 @@ It is recommended to always save `diff all` files of your flight controller sett
 Choose your firmware, then press "Flash Firmware".  The Configuration tool should now erase the target and flash the selected firmware to your Flight controller. All this assumes you have the correct drivers etc setup correctly, read further on for details.
 
 Unreleased firmware may be found by enabling `Show unstable releases` and selecting `Release And Release Candidate`.
+
 ![](images/show_unstable.png)
 
 ## Helio Spring/Strix F10
