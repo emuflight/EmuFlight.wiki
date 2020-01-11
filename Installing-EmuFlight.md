@@ -1,16 +1,19 @@
 # How to install EmuFlight firmware on your FC:
 
 Using [EmuFlight Configurator](https://github.com/emuflight/EmuConfigurator/releases), select the Firmware Flasher tab and select what firmware to flash in one of two different ways, online or local firmware.
-  1. Load online firmware.   
-Select Target and Version in the upper left corner. Press "Load Firmware [Online]", lower right part of the screen. 
-  2. Load local firmware.   
- Press the "Load firmware [Local]" button, you can now browse to the folder you have the local EmuFlight firmware file. Select the correct firmware hex-file matching your Flight Controller. 
+  1. Load online firmware.
+Select Target and Version in the upper left corner. Press "Load Firmware [Online]", lower right part of the screen.
+  2. Load local firmware.
+ Press the "Load firmware [Local]" button, you can now browse to the folder you have the local EmuFlight firmware file. Select the correct firmware hex-file matching your Flight Controller.
 
 ![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/emuconfig.png)
 
 It is recommended to always save `diff all` files of your flight controller settings, especially when upgrading between versions.  It is recommended to "Erase Flash" between major versions to avoid incompatible parameter values and to avoid CLI lock-up during the initial auto-complete cache building.
 
 Choose your firmware, then press "Flash Firmware".  The Configuration tool should now erase the target and flash the selected firmware to your Flight controller. All this assumes you have the correct drivers etc setup correctly, read further on for details.
+
+Unreleased firmware may be found by enabling `Show unstable releases` and selecting `Release And Release Candidate`.
+![](images/show_unstable.png)
 
 ## Helio Spring/Strix F10
 
@@ -24,7 +27,7 @@ A extra few steps are needed in the case of the Helio Spring and Strix F10 board
 
 4. Download the [latest IMU-F firmware](https://github.com/emuflight/imu-f/releases) then hit Select firmware
 
-![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/imuf_flashing_4.png) 
+![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/imuf_flashing_4.png)
 
 5. Leave 'Original HELIO Firmware' unchecked and hit Flash Firmware.
 
