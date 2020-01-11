@@ -15,3 +15,15 @@ The Boost Limit puts a limit on the EmuBoost which prevents the boost from becom
 EmuBoost is simply used for stick feel. If you would like a sharper response you can work at increasing your EmuBoost. If you run a large EmuBoost with a small Boost Limit the sticks will be very sharp at the start of movement changes. Stick feel from EmuBoost is a balance of EmuBoost and Boost Limit. An EmuBoost that is high with a Boost Limit that is high can cause oscillations. If EmuBoost is giving you oscillations lowering your Boost Limit will probably remove those oscillations.
 
 Tiny Whoops are usually happy running a EmuBoost of almost 1000 with a Boost Limit of 200 or more. This can really help lock in the sticks on a tiny whoop.
+
+***@ehitaja & @3dracingman Tip (0.2.0+):***
+```
+set feedforward_transition = 70
+set emu_boost = 155
+set emu_boost_yaw = 330
+set emu_boost_limit = 30
+set emu_boost_limit_yaw = 83
+set f_pitch = 30
+set f_roll = 30
+set f_yaw = 20
+```
