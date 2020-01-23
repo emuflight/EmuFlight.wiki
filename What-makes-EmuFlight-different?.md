@@ -32,5 +32,5 @@ New in the 0.2.0-RC1 Milestone
 
 Next unreleased & in-development Milestone
 * `smart_dterm_smoothing` (Smooths D near center stick)
-* `witchcraft` (Smooths dTerm over time; it may help remove bobble when D acts before P)
+* `witchcraft` (Smooths dTerm over time; it may help remove bobble when D acts before P. It averages the last _`x`_ samples of DTerm.)
 * Full PID controller for angle-mode very similar to the angle controller in silverware (previously P-only controller) 
