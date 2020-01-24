@@ -31,6 +31,6 @@ New in the 0.2.0-RC1 Milestone
 * EmuBoost split into Pitch/Roll and Yaw (tune EmuBoost separately for yaw)
 
 Next unreleased & in-development Milestone
-* `smart_dterm_smoothing` (Smooths D near center stick)
+* `smart_dterm_smoothing` (Smooths D near center stick. The value is the distance from center-stick that smoothing is active. It smooths by comparing current vs. past dTerm and shrinks dTerm more near center-stick. `50`=5% from center.)
 * `witchcraft` (Smooths dTerm over time; it may help remove bobble when D acts before P. It averages the last _`x`_ samples of DTerm.)
 * Full PID controller for angle-mode very similar to the angle controller in silverware (previously P-only controller) 
