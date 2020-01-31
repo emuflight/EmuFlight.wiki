@@ -14,6 +14,7 @@
 # Release Notes
 
  - [Beeper Problems](Beeper-Problems)
+ - [OSD font/logo Problems](OSD_font_logo)
 
 # Tuning Help
 
