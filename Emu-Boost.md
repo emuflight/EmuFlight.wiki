@@ -28,4 +28,15 @@ set f_roll = 30
 set f_yaw = 20
 ```
 
+However, many @EmuTestBandits were enjoying a prior recommendation of:
+```
+set emu_boost = 90
+set emu_boost_yaw = 40
+set emu_boost_limit = 90
+set emu_boost_limit_yaw = 40
+set f_pitch = 35
+set f_roll = 35
+set f_yaw = 35
+```
+
 ***@nerdCopter Tip (0.2.0+):*** As a less experienced freestyle pilot, I find high FF/Boost values a bit unbridled. Using an X-Lite controller, I prefer low RC-Rates in conjunction with Expo.  Having higher FF/Boost values seems to unsettle this and produce too quick of a response when moving sticks off center.  I prefer a smooth and subtle change.  For me, higher values also make it easier for me to overshoot my end of roll/flip target.  So for now I'm choosing Low FF/Boost values.  Also notice that many popular presets have zero FF/Boosts.
