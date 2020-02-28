@@ -31,6 +31,6 @@ New in the 0.2.0-RC1 Milestone
 * EmuBoost split into Pitch/Roll and Yaw (tune EmuBoost separately for yaw)
 
 Next unreleased & in-development Milestone
-* `smart_dterm_smoothing` (Smooths D near center stick. The value is the distance from center-stick that smoothing is active. It smooths by comparing current vs. past dTerm and shrinks dTerm more near center-stick. `50`=5% from center.)
+* `smart_dterm_smoothing` (Decreases d near small d values. The higher you run smart_dterm_smoothing the more it will attenuate low dTerm values and it will also start attenuating larger dterm values. It smooths dterm by comparing the average of the last two dTerm readings and shrinks dTerm more near small values. `50`=5% as seen in blackbox logs. Because of how this works it can essentially be used as a form of Dmin, removing the annoyance of dterm noise when the quad is hovering while still giving you access to the full dTerm effect to help during quick movements or propwash.)
 * `witchcraft` (Smooths dTerm over time; it may help remove bobble when D acts before P. It averages the last _`x`_ samples of DTerm.)
 * Full PID controller for angle-mode very similar to the angle controller in silverware (previously P-only controller) 
