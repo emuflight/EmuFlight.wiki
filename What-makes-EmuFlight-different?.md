@@ -33,7 +33,8 @@ EmuFlight is a fork of ButterFlight that has had many additions making it worthy
 **New in the 0.2.22-RC2 Milestone**
 * `smart_dterm_smoothing` (Decreases d near small d values. The higher you run smart_dterm_smoothing the more it will attenuate low dTerm values and it will also start attenuating larger dterm values. It smooths dterm by comparing the average of the last two dTerm readings and shrinks dTerm more near small values. `50`=5% as seen in blackbox logs. Because of how this works it can essentially be used as a form of Dmin, removing the annoyance of dterm noise when the quad is hovering while still giving you access to the full dTerm effect to help during quick movements or propwash.)
 * `witchcraft` (Smooths dTerm over time; it may help remove bobble when D acts before P. It averages the last _`x`_ samples of DTerm.)
-* Full PID controller for angle-mode very similar to the angle controller in silverware (previously P-only controller) (Technically P&D, no I)
+* Full PID controller for angle-mode very similar to the angle controller in silverware (Previously P-only) (Now, technically P&D, no I)
+* Removal of unnecessary Dynamic LPF's
 
 **Next unreleased & in-development Milestone**
 * SPA per axis
