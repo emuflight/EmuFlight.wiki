@@ -1,7 +1,7 @@
 ### What makes EmuFlight different?
 EmuFlight is a fork of ButterFlight that has had many additions making it worthy of attention. Most notably is the addition of the Helio IMUF filtering on all flight controllers. With EmuFlight being a fork of ButterFlight, EmuFlight is quite similar to betaflight 3.5 except with many improvements making the switch to EmuFlight very worthwhile.
 
-What features does EmuFlight have that Betaflight does not? 
+**What features does EmuFlight have that Betaflight does not?**
 * Feathered PIDs (previously Buttered PIDs, calculating the dterm using measurement which is smoother)
 * IMUF filtering on all flight controllers
 * i_decay (unique way of handling iTerm building during quick moves)
@@ -12,7 +12,7 @@ What features does EmuFlight have that Betaflight does not?
 * TPA can be a boosting factor now. Especially useful in conjunction with the iTerm
 * AKK VTX hack on each build (no longer the need to download a special branch for this!)
 
-New in the 0.2.0-RC1 Milestone
+**New in the 0.2.0-RC1 Milestone**
 * Dropped F3 support
 * Community provided preset-tunes in the Configurator
 * Fixes to the IMUF filter for non-Helio FC
@@ -30,12 +30,12 @@ New in the 0.2.0-RC1 Milestone
 * Dynamic Gyro LPF and Dynamic dTerm LPF (still experimental)
 * EmuBoost split into Pitch/Roll and Yaw (tune EmuBoost separately for yaw)
 
-New in the 0.2.22-RC2 Milestone
+**New in the 0.2.22-RC2 Milestone**
 * `smart_dterm_smoothing` (Decreases d near small d values. The higher you run smart_dterm_smoothing the more it will attenuate low dTerm values and it will also start attenuating larger dterm values. It smooths dterm by comparing the average of the last two dTerm readings and shrinks dTerm more near small values. `50`=5% as seen in blackbox logs. Because of how this works it can essentially be used as a form of Dmin, removing the annoyance of dterm noise when the quad is hovering while still giving you access to the full dTerm effect to help during quick movements or propwash.)
 * `witchcraft` (Smooths dTerm over time; it may help remove bobble when D acts before P. It averages the last _`x`_ samples of DTerm.)
 * Full PID controller for angle-mode very similar to the angle controller in silverware (previously P-only controller) (Technically P&D, no I)
 
-Next unreleased & in-development Milestone
+**Next unreleased & in-development Milestone**
 * SPA per axis
 * Gyro and dTerm LPF's per axis
 * `gyro_average` (Averages _`x`_ gyro samples.  Should reduce anomalous gyro spikes) @kumokraft: _In theory I think [it] could help with large quads that have some flex in the arms [...] a possible tool for problematic builds or gyros [...] Cinewhoop? Or anything that has wobbly behaviors?._
