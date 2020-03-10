@@ -18,12 +18,12 @@
 
 # Tuning Help
 
- - [Pt1 or Biquad?](Pt1-or-Biquad)
+ - [PT1 or BiQuad?](Pt1-or-Biquad)
  - [IMUF](IMUF)
  - [RC Smoothing](RC-Smoothing)
  - [Smart dTerm Smoothing](smart-dTerm-smoothing)
  - [WitchCraft](WitchCraft)
-
+ - [Acro and NFE-Racer Modes](Angle-and-NFE-Racer-modes)
 
 # Unique EmuFlight Features
 
