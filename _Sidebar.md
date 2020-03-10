@@ -16,22 +16,19 @@
  - [Beeper Problems](Beeper-Problems)
  - [OSD font/logo Problems](OSD_font_logo)
 
-# Tuning Help
+# Features and Tuning
 
  - [PT1 or BiQuad?](Pt1-or-Biquad)
  - [IMUF](IMUF)
- - [RC Smoothing](RC-Smoothing)
- - [Smart dTerm Smoothing](smart-dTerm-smoothing)
- - [WitchCraft](WitchCraft)
- - [Acro and NFE-Racer Modes](Angle-and-NFE-Racer-modes)
-
-# Unique EmuFlight Features
-
  - [Helio Filtering](Helio-Filtering)
  - [i_decay](i_decay)
  - [Emu Boost](Emu-Boost)
  - [TPA](TPA)
  - [SPA](SPA)
+ - [RC Smoothing](RC-Smoothing)
+ - [Smart dTerm Smoothing](smart-dTerm-smoothing)
+ - [WitchCraft](WitchCraft)
+ - [Acro and NFE-Racer Modes](Angle-and-NFE-Racer-modes)
 
 # EmuFlight Community Presets
  - [Presets](Presets)
