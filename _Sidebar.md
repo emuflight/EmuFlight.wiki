@@ -6,15 +6,11 @@
  - [What makes EmuFlight different?](What-makes-EmuFlight-different%3F)
  - [Why use EmuFlight?](Why-use-EmuFlight%3F)
 
-# Frequently Asked Questions
-
+# FAQ and Issues
  - [Are you Helio/ButterFlight?](Are-you-Helio-or-ButterFlight%3F)
- - [32k](32k)
-
-# Release Notes
-
+ - [32k Gyro and PID Loops](32k)
  - [Beeper Problems](Beeper-Problems)
- - [OSD font/logo Problems](OSD_font_logo)
+ - [OSD font/logo/crosshair Problems](OSD_font_logo)
 
 # Features and Tuning
 
