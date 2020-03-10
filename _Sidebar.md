@@ -21,6 +21,9 @@
  - [Pt1 or Biquad?](Pt1-or-Biquad)
  - [IMUF](IMUF)
  - [RC Smoothing](RC-Smoothing)
+ - [Smart dTerm Smoothing](smart-dTerm-smoothing)
+ - [WitchCraft](WitchCraft)
+
 
 # Unique EmuFlight Features
 
