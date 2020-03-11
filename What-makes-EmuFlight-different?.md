@@ -42,7 +42,7 @@ EmuFlight is a fork of ButterFlight that has had many additions making it worthy
 * `gyro_average` (Averages _`x`_ gyro samples.  Should reduce anomalous gyro spikes) @kumokraft: _In theory I think [it] could help with large quads that have some flex in the arms [...] a possible tool for problematic builds or gyros [...] Cinewhoop? Or anything that has wobbly behaviors?._
 * purge inactive yaw lpf, purge unnecessary dTerm notch
 * `sharpness` for both Helio IMUF and and non-Helio flight controllers
-* Update GUI for 0.2.0+ features
+* Update GUI for 0.3.0+ features
 * vbat compensation
 * Targets
 * Bug fixes
