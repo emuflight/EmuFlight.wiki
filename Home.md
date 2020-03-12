@@ -6,7 +6,6 @@ Welcome to the wiki for the greatest flight controller software available for bo
 **New to EmuFlight and just want to get started? See the [Installation Section](https://github.com/emuflight/EmuFlight-Butter-Varient/wiki/Installing-EmuFlight).**
 
 ## News
-* "Silent Release" 0.2.22-RC2 is imminent. This is an interim release while development toward 0.3.0 continues.
 * Feature listing per firmware milestone are in the [What makes EmuFlight different?](https://github.com/emuflight/EmuFlight/wiki/What-makes-EmuFlight-different%3F) link.
  
 ## Wiki Tips
