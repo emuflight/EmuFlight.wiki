@@ -12,7 +12,7 @@ set witchcraft_pitch = 0
 set witchcraft_yaw = 0
 ```
 
-0.2.22-RC2 defaults:
+Defaults:
 ```
 set witchcraft_roll = 2
 set witchcraft_pitch = 2
