@@ -4,7 +4,7 @@ PIDs for these mode are CLI only. These modes do not use the PIDs that are expos
 
 NFE-Racer mode is equivalent of Angle-Mode on roll and Acro-Mode on pitch.
 
-0.2.22-RC2 defaults:
+Defaults:
 ```
 set nfe_racermode = OFF
 set p_angle_low = 100
