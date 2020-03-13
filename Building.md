@@ -18,3 +18,5 @@ make HELIOSPRING FOXEERF405 MATEKF722
 
 # make all --keep-going
 ```
+
+Note: this works with `git checkout [branch or commit]` also.
