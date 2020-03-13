@@ -28,4 +28,5 @@
  - [32k Gyro and PID Loops](32k)
  - [Beeper Problems](Beeper-Problems)
  - [OSD font/logo/crosshair Problems](OSD_font_logo)
+ - [Building Targets](Building)
 
