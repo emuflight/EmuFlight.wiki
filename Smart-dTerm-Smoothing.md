@@ -9,9 +9,9 @@ set smart_dterm_smoothing_pitch = 0
 set smart_dterm_smoothing_yaw = 0
 ```
 
-Unreleased 0.2.22-RC defaults:
+Defaults:
 ```
-set smart_dterm_smoothing_roll = 40
-set smart_dterm_smoothing_pitch = 70
+set smart_dterm_smoothing_roll = 50
+set smart_dterm_smoothing_pitch = 50
 set smart_dterm_smoothing_yaw = 0
 ```
