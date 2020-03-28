@@ -1,6 +1,6 @@
 Angle-Mode and NFE-Racer mode
 
-PIDs for these mode are CLI only. These modes do not use the PIDs that are exposed in the EmuConfigurator at this time.
+Angle-Mode/NFE PIDs are exposed in CLI only until 0.3.0 release.
 
 NFE-Racer mode is equivalent of Angle-Mode on roll and Acro-Mode on pitch.
 
