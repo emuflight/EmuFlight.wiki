@@ -1,6 +1,6 @@
-Angle-Mode and NFE-Racer mode
+### Angle-Mode and NFE-Racer Mode
 
-Angle-Mode/NFE PIDs are exposed in CLI only until 0.3.0 release.
+These PIDs are exposed in CLI only until 0.3.0 release.
 
 NFE-Racer mode is equivalent of Angle-Mode on roll and Acro-Mode on pitch.
 
