@@ -1,4 +1,4 @@
-![](/emuflight/EmuFlight-Butter-Varient/raw/Main/docs/assets/images/EmuFlight.png)
+![](https://raw.githubusercontent.com/wiki/emuflight/EmuFlight/images/EMUFLIGHT-LOGO_TransparentBackground_380.png)
 
 # Welcome to the EmuFlight Wiki
 Welcome to the wiki for the greatest flight controller software available for both racing and freestyle drones.
