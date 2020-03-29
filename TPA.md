@@ -8,4 +8,4 @@ Defaults for TPA are:
 * **TPA D: 0.5**
 * **TPA Breakpoint 1350**
 
-![](/emuflight/EmuFlight/blob/Main/docs/assets/images/Emu_TPA_2.png)
+![](/emuflight/EmuFlight/blob/master/docs/assets/images/Emu_TPA_2.png)
