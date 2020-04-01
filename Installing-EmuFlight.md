@@ -16,7 +16,7 @@ Unreleased firmware may be found by enabling `Show unstable releases` and select
 
 ![](https://github.com/emuflight/EmuFlight/wiki/images/show_unstable.png)
 
-## Helio Spring/Strix F10
+## Helio Spring/Strix F10/Mode2Flux
 
 A extra few steps are needed in the case of the Helio Spring and Strix F10 boards after flashing the firmware in the steps above.
 
@@ -26,7 +26,7 @@ A extra few steps are needed in the case of the Helio Spring and Strix F10 board
 
 ![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/imuf_flashing_3.png)
 
-4. Download an appropriate [latest IMU-F firmware](https://github.com/emuflight/imu-f/releases) then hit Select firmware.  Note: Development versions up to 0.2.31 inclusive can use any IMUF up to 224 inclusive.  Dev 0.2.32 and above including soon to be released 0.3.0 will need a newer IMUF for the new `sharpness` variable.
+4. Download an appropriate [IMU-F firmware](https://github.com/emuflight/imu-f/releases) then hit Select firmware.  Note: Development versions up to 0.2.31 inclusive can use any IMUF up to 224 inclusive.  Dev 0.2.32 and above including soon to be released 0.3.0 will need a newer IMUF for the new `sharpness` variable.
 
 ![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/imuf_flashing_4.png)
 
