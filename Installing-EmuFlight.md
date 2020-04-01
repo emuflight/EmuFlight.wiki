@@ -30,7 +30,7 @@ A extra few steps are needed in the case of the Helio Spring and Strix F10 board
 
 ![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/imuf_flashing_4.png)
 
-5. Leave 'Original HELIO Firmware' unchecked and hit Flash Firmware.
+5. Leave 'Original HELIO Firmware' unchecked and hit Flash Firmware. Note: Older HelioRC® provided IMUF firmware requires the checkbox enabled; whereas EmuFlight™ provided IMUF firmware require the checkbox disabled.  If for any reason you flash in the wrong mode, you must plug in your FC and wait a full 5 minutes to re-flash it properly. Do not worry, it is not bricked; just wait for the timeout.
 
 ![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/imuf_flashing_5.png)
 
