@@ -6,7 +6,7 @@ Select Target and Version in the upper left corner. Press "Load Firmware [Online
   2. Load local firmware.
  Press the "Load firmware [Local]" button, you can now browse to the folder you have the local EmuFlight firmware file. Select the correct firmware hex-file matching your Flight Controller.
 
-![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/emuconfig.png)
+![](https://github.com/emuflight/emuflight/blob/master/docs/assets/images/emuconfig.png)
 
 It is recommended to always save `diff all` files of your flight controller settings, especially when upgrading between versions.  It is recommended to "Erase Flash" between major versions to avoid incompatible parameter values and to avoid CLI lock-up during the initial auto-complete cache building.
 
@@ -14,7 +14,7 @@ Choose your firmware, then press "Flash Firmware".  The Configuration tool shoul
 
 Unreleased firmware may be found by enabling `Show unstable releases` and selecting `Release And Release Candidate`.
 
-![](images/show_unstable.png)
+![](https://github.com/emuflight/EmuFlight/wiki/images/show_unstable.png)
 
 ## Helio Spring/Strix F10
 
@@ -26,7 +26,7 @@ A extra few steps are needed in the case of the Helio Spring and Strix F10 board
 
 ![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/imuf_flashing_3.png)
 
-4. Download the [latest IMU-F firmware](https://github.com/emuflight/imu-f/releases) then hit Select firmware
+4. Download an appropriate [latest IMU-F firmware](https://github.com/emuflight/imu-f/releases) then hit Select firmware.  Note: Development versions up to 0.2.31 inclusive can use any IMUF up to 224 inclusive.  Dev 0.2.32 and above including soon to be released 0.3.0 will need a newer IMUF for the new `sharpness` variable.
 
 ![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/imuf_flashing_4.png)
 
