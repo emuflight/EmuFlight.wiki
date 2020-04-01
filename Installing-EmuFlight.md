@@ -16,7 +16,7 @@ Unreleased firmware may be found by enabling `Show unstable releases` and select
 
 ![](https://github.com/emuflight/EmuFlight/wiki/images/show_unstable.png)
 
-## Helio Spring/Strix F10/Mode2Flux
+## Helio-Spring/Strix-F10/Mode2-Flux
 
 A extra few steps are needed in the case of the Helio Spring and Strix F10 boards after flashing the firmware in the steps above.
 
