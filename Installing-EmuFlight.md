@@ -6,7 +6,7 @@ Select Target and Version in the upper left corner. Press "Load Firmware [Online
   2. Load local firmware.
  Press the "Load firmware [Local]" button, you can now browse to the folder you have the local EmuFlight firmware file. Select the correct firmware hex-file matching your Flight Controller.
 
-![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/emuconfig.png)
+![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/emuconfig.png)
 
 It is recommended to always save `diff all` files of your flight controller settings, especially when upgrading between versions.  It is recommended to "Erase Flash" between major versions to avoid incompatible parameter values and to avoid CLI lock-up during the initial auto-complete cache building.
 
@@ -24,19 +24,19 @@ A extra few steps are needed in the case of the Helio Spring and Strix F10 board
 2. Open the .exe file
 3. Type or select COM port and hit Connect, you should be presented with information on the board and IMU-F version.
 
-![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/imuf_flashing_3.png)
+![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/imuf_flashing_3.png)
 
 4. Download the [latest IMU-F firmware](https://github.com/emuflight/imu-f/releases) then hit Select firmware
 
-![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/imuf_flashing_4.png)
+![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/imuf_flashing_4.png)
 
 5. Leave 'Original HELIO Firmware' unchecked and hit Flash Firmware.
 
-![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/imuf_flashing_5.png)
+![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/imuf_flashing_5.png)
 
 6. You should be presented with the status text on the left updating. Wait until this is finished and a prompt will appear stating that you have been disconnected from the port. Hit OK and the Updater will close automatically.
 
-![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/Main/docs/assets/images/imuf_flashing_6.png)
+![](https://github.com/emuflight/EmuFlight-Butter-Varient/blob/master/docs/assets/images/imuf_flashing_6.png)
 
 **Congratulations! You have updated your IMU-F firmware**
 
