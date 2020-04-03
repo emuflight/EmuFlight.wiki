@@ -1,4 +1,4 @@
-`smart_dterm_smoothing_[roll|pitch|yaw]` smooths dTerm near stick center. The value is the maximum stick-deflection where smoothing will be active.  There will be more smoothing at center.  A value of 0 or 1 is effectively off.  Default is 50 (5% from center) on Roll and Pitch, 0 on Yaw. Maximum allowed is 250 (25% from center). Smoothing mathematics does not cause delay.
+'smart_dterm_smoothing_[roll|pitch|yaw]' is a dTerm minimizer based on how high dTerm is at any given moment.  It will reduce dTerm when it is small, but will allow full dTerm when it is big.  A value of 0 is off.  Default is 5 (0.5%) on Roll and Pitch, 0 on Yaw. Maximum allowed is 250 (25%). Smoothing mathematics does not cause delay.
 
 When tuning from scratch, you may turn this off.
 
@@ -11,7 +11,7 @@ set smart_dterm_smoothing_yaw = 0
 
 Defaults:
 ```
-set smart_dterm_smoothing_roll = 50
-set smart_dterm_smoothing_pitch = 50
+set smart_dterm_smoothing_roll = 5
+set smart_dterm_smoothing_pitch = 5
 set smart_dterm_smoothing_yaw = 0
 ```
