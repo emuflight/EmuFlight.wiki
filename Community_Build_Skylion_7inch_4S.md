@@ -1,7 +1,7 @@
 ### @Skylion
 https://www.youtube.com/c/skylionfpv
 
-Preset Name (Helio): `Skylion 7 inch`
+Preset Name (Helio): `7inch-4S-2408-1900KV-Skylion`
 
 Spec:
 - Prototype Floss Frame
