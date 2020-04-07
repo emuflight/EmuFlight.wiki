@@ -1,7 +1,7 @@
 ### @FilThrillz
 https://www.youtube.com/channel/UCak9tzIVFJdci3hAwNphVnw
 
-Preset Name (Helio): `5inch-4S-FilThrillz-freestyle`
+Preset Name (Helio): `5inch-4S-2207-2750KV-FilThrillz-freestyle`
 
 Spec:
 - Activate FPV Stella 5 inch Frame
