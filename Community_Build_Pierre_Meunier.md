@@ -1,9 +1,9 @@
 ### @Pierre Meunier
 https://www.youtube.com/channel/UCOG74VpKQhtQKyuYOKNE4Tw
 
-Preset Name (Non-Helio): `5inch-Pierre Meunier`
-
-Preset Name (Helio): `Pierre Meunier`
+Preset Names:
+* `5inch-4S-2306-2500KV-Pierre-Meunier`
+* `5inch-VR-4S-2306-2550KV-Pierre-Meunier`
 
 Spec: Freestyle
 - Frame AK47 Team Mistral
