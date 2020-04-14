@@ -19,7 +19,7 @@
  - [Smart dTerm Smoothing](smart-dTerm-smoothing)
  - [WitchCraft](WitchCraft)
  - [Acro and NFE-Racer Modes](Angle-and-NFE-Racer-modes)
- - [Rate Dynmaics](Rate-Dynamics)
+ - [Rate Dynamics](Rate-Dynamics)
 
 # EmuFlight Community Presets
  - [Presets](Presets)
