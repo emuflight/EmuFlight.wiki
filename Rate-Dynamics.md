@@ -30,7 +30,7 @@ set rate_center_correction = 10
 set rate_center_weight = 35
 set rate_end_sensitivity = 130
 set rate_end_correction = 10
-set rate_end_weight = 35          #or lower
+set rate_end_weight = 35          #or less
 ```
 
 **Racing** - These settings should smooth center-stick a little while still providing an aggressive and responsive feel overall.
