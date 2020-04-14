@@ -1,4 +1,4 @@
-**Rate Dynamics** is a stick-feel modifier.  This may be one of EmuFlight's greatest achievement as it allows the pilot to achieve any input control characteristics desired. Rate Dynamics is essentially a PID controller for RC Command.
+**Rate Dynamics** is a stick-feel modifier.  This may be one of EmuFlight's greatest achievements for 0.3.0 as it allows the pilot to achieve any input control characteristics desired. Rate Dynamics is essentially a PID controller for RC Command.
 
 The following are preliminary estimates for desired feel.  This may change as more pilots provide feedback.  You may use these as a base, then tune to your preference.
 
