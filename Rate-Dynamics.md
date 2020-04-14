@@ -13,14 +13,14 @@ set rate_end_correction = 10
 set rate_end_weight = 0
 ```
 
-**Cinematic** - Very smooth center-stick.  These settings drastically slow down instant moves near the center of the stick, but leaves end-of-stick untouched.  This will feel less responsive but should result in very smooth video footage.
+**Cinematic** - Very smooth center-stick.  These settings drastically slow down instant moves near the center of the stick, but leaves end-of-stick untouched.  This will feel less responsive but should result in very smooth video footage. The high weight near the center does a very good job of smoothing out all stick movements near the center of your stick.
 ```
 set rate_center_sensitivity = 80  #or less
 set rate_center_correction = 20   #or less
 set rate_center_weight = 85       #or more
-set rate_end_sensitivity = 50     #or more
-set rate_end_correction = 10
-set rate_end_weight = 0
+set rate_end_sensitivity = 90     #or less
+set rate_end_correction = 10      #or more
+set rate_end_weight = 50          #or more
 ```
 
 **Freestyle** - This is a very open-to-modification estimate because this style is a strong personal preference to individual pilots. These settings should smooth the center-stick some, yet still allow quick flips to be very fast.  It should also smooth the entire movement overall.
