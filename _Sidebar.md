@@ -30,4 +30,5 @@
  - [Beeper Problems](Beeper-Problems)
  - [OSD font/logo/crosshair Problems](OSD_font_logo)
  - [Building Targets](Building)
+ - [GPS Lock Bypass](GPS-Lock-Bypass)
 
