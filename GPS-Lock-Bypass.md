@@ -1,1 +1,1 @@
-Bypassing the satellite lock requirement may be a safety issue.  We do _not_ recommend such; However, it is frequently asked if such is possible.  This is technically possible with `set gps_rescue_min_sats = 0`.
+Bypassing the satellite lock requirement may be a safety issue.  We do _not_ recommend such; However, it is frequently asked if such is possible.  This is technically possible with `set gps_rescue_min_sats = 0`.  Maybe a good compromise is `3`. Default is `8`.
