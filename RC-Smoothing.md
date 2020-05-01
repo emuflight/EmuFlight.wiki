@@ -11,7 +11,7 @@ set rc_smoothing_input_type = BIQUAD
 set rc_smoothing_derivative_type = BIQUAD
 ```
 
-***@Skylion Tip:*** I use the following on every quad:
+***@Skylion Tip:*** I use the following on every quad for Crossfire, but the 55hz input is subjective -- up to 65 for a larger quad, or down to 45 for a micro.
 ```
 set rc_interp_ch = RPYT
 set rc_smoothing_type = FILTER
