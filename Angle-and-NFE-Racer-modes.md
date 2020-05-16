@@ -1,8 +1,21 @@
 ### Angle-Mode and NFE-Racer Mode
 
-These PIDs are exposed in CLI only until 0.3.0 release.
+ONLY IN 0.3.0 AND LATER
+
+Angle mode in EmuFlight has taken a lot of influence from SilverWare angle code. As such EmuFlight has advanced angle mode features only found in EmuFlight and SilverWare. 
+
+## Angle PIDs
+
+Angle mode has high and low pids. This referrers to high error and low error, aka high error is from crashes or very, very abrupt stick movements. The reason why there are low and high pids is simple, it removes most of issues that happen when crashing or bumping into things in angle mode. This means you are far less likely to get sucked against a wall or get thrown off at a weird angle.
+
+Low angle pids are your primary "flight" pids. As such angle P is equivalent to angle strength, and angle D is an actual D on your angle. EmuFlight also has a FeedForward for angle mode (currently the only FeedForward in EmuFlight). This will make the angle feel more reactive to your movements, set it to high and you will overshoot and it will not feel right. If you are crashing and constantly getting sucked against a wall or having other issues try lowering the high angle pid settings. Setting that lower will have less leveling effect at a high angle error, which happens as your whoop tries to suck into a wall.
+
+Angle expo adds an exponential curve to your sticks while in angle mode. Your rates have no effect (except for yaw) while you are in angle mode. Angle expo adds a curve which keeps angle from being directly linear based on your stick deflection. This can make it easier to run a higher max angle without it feeling to jittery.
+
+### NFE-Racer Mode
 
 NFE-Racer mode is equivalent of Angle-Mode on roll and Acro-Mode on pitch.
+To enable NFE-Racer mode look in the pids tab or type "set nfe_racermode = ON" in the cli.
 
 Defaults:
 ```
