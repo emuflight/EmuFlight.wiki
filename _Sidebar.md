@@ -18,9 +18,8 @@
  - [RC Smoothing](RC-Smoothing)
  - [Smart dTerm Smoothing](smart-dTerm-smoothing)
  - [WitchCraft](WitchCraft)
- - [Acro and NFE-Racer Modes](Angle-and-NFE-Racer-modes)
+ - [Angle/Horizon and NFE-Racer Modes](Angle-and-NFE-Racer-modes)
  - [Rate Dynamics](Rate-Dynamics)
- - [Angle Features](Angle-Features)
 
 # EmuFlight Community Presets
  - [Presets](Presets)
