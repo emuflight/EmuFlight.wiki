@@ -27,6 +27,17 @@ set rate_end_correction = 10      #or more
 set rate_end_weight = 50          #or more
 ```
 
+***Kebab FPV CineWhoop Super Cinematic*** - Very anemic near the stick center and very numbed down feeling. Perfect for never over correcting and causing unwanted sharp movements. For best stick feel this probably isn't for you, but if you want to fly super smooth with little effort try this
+
+```
+set rate_center_sensitivity = 55  
+set rate_center_correction = 25   
+set rate_center_weight = 90       
+set rate_end_sensitivity = 100    
+set rate_end_correction = 10      
+set rate_end_weight = 50          
+```
+
 **Freestyle** - This is a very open-to-modification estimate because this style is a strong personal preference to individual pilots. These settings should smooth the center-stick some, yet still allow quick flips to be very fast.  It should also smooth the entire movement overall.
 ```
 set rate_center_sensitivity = 80
