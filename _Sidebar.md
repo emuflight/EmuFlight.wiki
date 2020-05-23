@@ -10,6 +10,7 @@
 
  - [PT1 or BiQuad?](Pt1-or-Biquad)
  - [IMUF](IMUF)
+ - [Sharpness](Sharpness)
  - [Helio Filtering](Helio-Filtering)
  - [i_decay](i_decay)
  - [Emu Boost](Emu-Boost)
