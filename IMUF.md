@@ -8,8 +8,16 @@ Think of Q as “Trust”. The more you “trust” the gyro measurement, the le
 ## W
 W is the amount of gyro readings which the IMUF filter looks at to determine its filter. Lower W gives a sharper stick feel. Larger craft prefer a higher W value. Increasing W does not increase delay in the filter, instead it just increases the window of gyro readings from the past that the filter looks at to make its calculations. The default for a typical 5" quadcopter is 32. Generally, racers may prefer a lower W while freestylers may prefer a larger W. While a lower W may reduce smoothness, it may also assist in cutting through heavy winds -- consider using profiles for low-wind vs high-wind days.
 
+## Sharpness
+EmuFlight has also introduced Sharpness to reduce over-filtering.  Please see the [Sharpness](https://github.com/emuflight/EmuFlight/wiki/Sharpness) article.
+
+
+***
+
+
 ***@Skylion Tip:*** W seems to have more of a correlation to the size of your craft and the style of your flying than anything. So for example if your tuning a tiny whoop/toothpick/micro2"-3" your W will feel good anywhere between 16-48, 4"-6" can be happy anywhere between 16-64, 7"+ tend to be happy from 64-256, X-Class will like 300+, the bigger the props the higher the W. Also if you're racing you will probably prefer a lower W than if your freestyling. Also I've found that W likes to be set to a multiple of 8 but I highly suggest going back and forth and choosing the W setting that flies best for you.
 
 ## Tuning Flowchart
-Use the following Flowchart for basic PID tuning.  Disable TPA, Anti-Gravity and special features such as SPA, EmuBoost, & FeedForward while achieving a good tune.  Then re-enable or modify features as needed for further fine-tuning.
+Use the following Flowchart for basic PID tuning.  Start by disabling Dynamic-Filter, TPA, Anti-Gravity, SPA, EmuBoost, & FeedForward while achieving a good tune.  Then re-enable or modify features as needed for further fine-tuning.
+
 ![Tuning](https://github.com/emuflight/EmuFlight/wiki/images/EmuFlight-Tuning.jpg)
