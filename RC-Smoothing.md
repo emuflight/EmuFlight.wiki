@@ -6,7 +6,7 @@ RC Smoothing is a personal preference and may be specific to components used.  R
 set rc_interp_ch = RPYT
 set rc_smoothing_type = FILTER
 set rc_smoothing_input_hz = 50
-set rc_smoothing_derivative_hz = 85   #(or 75)
+set rc_smoothing_derivative_hz = 75
 set rc_smoothing_input_type = BIQUAD
 set rc_smoothing_derivative_type = BIQUAD
 ```
