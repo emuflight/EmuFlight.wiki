@@ -1,5 +1,5 @@
 ### RC Smoothing
-RC Smoothing is a personal preference and may be specific to components used.  RC Smoothing is CPU intensive. Generally BiQuad is Smoother and cost of minor delay. PT1 faster at cost of minor less-smooth.
+RC Smoothing is a personal preference and may be specific to components used.  RC Smoothing is CPU intensive. Generally, BiQuad is smoother at cost of minor delay and PT1 faster at cost of minor less smoothness.
 
 ***@3dracingman Tip:*** Racers should leave RC Smoothing defaults.  For freestylers, if not using BBL to analyze RC Command, then Interpolation is a good start.  I have spent many hours of testing and concluded the following personal preference:
 ```
