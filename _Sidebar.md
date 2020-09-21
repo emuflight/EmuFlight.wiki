@@ -30,7 +30,7 @@
  - [32k Gyro and PID Loops](32k)
  - [Beeper Problems](Beeper-Problems)
  - [OSD font/logo/crosshair Problems](OSD_font_logo)
- - [VTX PINIO User1](VTX-PINIO-User1)
+ - [VTX PINIO User1 / Pit Mode](VTX-PINIO-User1)
  - [Building Targets](Building)
  - [GPS Lock Bypass](GPS-Lock-Bypass)
  - [DJI compatibility](DJI)
