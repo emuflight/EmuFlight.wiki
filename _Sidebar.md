@@ -14,7 +14,7 @@
  - [Helio Filtering](Helio-Filtering)
  - [i-Decay](i_decay)
  - [i-Term Relax / windup](https://github.com/emuflight/EmuFlight/wiki/iTerm-Relax)
- - [Emu Boost](Emu-Boost)
+ - [EmuBoost / DBoost](Emu-Boost)
  - [TPA](TPA)
  - [SPA](SPA)
  - [RC Smoothing](RC-Smoothing)
