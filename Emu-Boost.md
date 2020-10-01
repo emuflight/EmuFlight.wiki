@@ -5,6 +5,8 @@ EmuBoost is similar to FeedForward in that it changes your stick feel. One way t
 
 0.2.0+: EmuBoost and FeedForward now work together graciously since we now have a combined PID controller.
 
+0.3.0+: Feed Forward was removed completely.
+
 ### How does EmuBoost work?
 EmuBoost is a boost to the error used in calculating your pterm and iterm. This means that your moves will be more aggressive when running a high EmuBoost. Small craft like whoops are quite happy running an EmuBoost of almost 1000!
 
@@ -16,12 +18,15 @@ EmuBoost is simply used for stick feel. If you would like a sharper response you
 
 Tiny Whoops are usually happy running a EmuBoost of almost 1000 with a Boost Limit of 200 or more. This can really help lock in the sticks on a tiny whoop.
 
+### DBoost
+DBoost/Limit is essentially the same, but is a boost to the error used in calculating your dterm.  Defaults of 0 are off.  Enabling this will be a personal preference and tuning may require lower dTerms and feathered-PIDs adjustments.  If feathered-PID are <= 70, DBoost may induce dTerm kick or jello.
+
 ***@ehitaja & @3dracingman Tip (0.2.0+):***
 ```
 set feedforward_transition = 70
 set emu_boost = 155
-set emu_boost_yaw = 330
 set emu_boost_limit = 30
+set emu_boost_yaw = 330
 set emu_boost_limit_yaw = 83
 set f_pitch = 30
 set f_roll = 30
@@ -31,12 +36,12 @@ set f_yaw = 20
 However, many @EmuTestBandits were enjoying a prior recommendation of:
 ```
 set emu_boost = 90
-set emu_boost_yaw = 40
 set emu_boost_limit = 90
+set emu_boost_yaw = 40
 set emu_boost_limit_yaw = 40
 set f_pitch = 35
 set f_roll = 35
 set f_yaw = 35
 ```
 
-***@nerdCopter Tip (0.2.0+):*** As a less experienced freestyle pilot, I find high FF/Boost values a bit unbridled. Using an X-Lite controller, I prefer low RC-Rates in conjunction with Expo.  Having higher FF/Boost values seems to unsettle this and produce too quick of a response when moving sticks off center.  I prefer a smooth and subtle change.  For me, higher values also make it easier for me to overshoot my end of roll/flip target.  So for now I'm choosing Low FF/Boost values.  Also notice that many popular presets have zero FF/Boosts.
+***@nerdCopter Tip (0.2.0+):*** As a less experienced freestyle pilot, I find high FF/Boost values a bit unbridled. Using an X-Lite controller, I prefer low RC-Rates in conjunction with Expo.  Having higher FF/Boost values seems to unsettle this and produce too quick of a response when moving sticks off center.  I prefer a smooth and subtle change.  For me, higher values also make it easier to overshoot my end of roll/flip target.  So for now I'm choosing Low FF/Boost values.  Also notice that many popular presets have zero FF/Boosts.
