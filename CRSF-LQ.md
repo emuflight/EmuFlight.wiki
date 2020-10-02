@@ -8,3 +8,4 @@ Enable LQ, Enable RSSI_ADC in Configurator, Enable RSSI/LQ ISD in Configurator
 
 Blink warning is configurable with CLI `set osd_lq_alarm`. Default is 170.
 
+This is the first implementation and may need work.
