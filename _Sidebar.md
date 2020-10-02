@@ -13,7 +13,7 @@
  - [Sharpness](Sharpness)
  - [Helio Filtering](Helio-Filtering)
  - [i-Decay](i_decay)
- - [i-Term Relax / windup](https://github.com/emuflight/EmuFlight/wiki/iTerm-Relax)
+ - [i-Term Relax / windup](iTerm-Relax)
  - [EmuBoost / DBoost](Emu-Boost)
  - [TPA](TPA)
  - [SPA](SPA)
@@ -22,6 +22,7 @@
  - [WitchCraft](WitchCraft)
  - [Angle/Horizon and NFE-Racer Modes](Angle-and-NFE-Racer-modes)
  - [Rate Dynamics](Rate-Dynamics)
+ - [CRSF LQ](CRSF-LQ)
 
 # EmuFlight Community Presets
  - [Presets](Presets)
