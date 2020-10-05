@@ -1,6 +1,6 @@
 ## Basic TBS Crossfire LQ Support
 
-Enable LQ, Enable RSSI_ADC in Configurator, Enable RSSI/LQ ISD in Configurator 
+Enable LQ, Enable RSSI_ADC in Configurator, Enable RSSI/LQ OSD in Configurator 
 
 * mode 0 4hz 0-100 (1xLQ)
 * mode 1 50hz 0-100 (1xLQ)
