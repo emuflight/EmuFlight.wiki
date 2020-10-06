@@ -30,20 +30,18 @@ EmuFlight is a fork of ButterFlight that has had many additions making it worthy
 * Dynamic Gyro LPF and Dynamic dTerm LPF (still experimental)
 * EmuBoost split into Pitch/Roll and Yaw (tune EmuBoost separately for yaw)
 
-**Unreleased 0.2.22-RC2** (you may build your own. `git checkout milestone_build_0.2.22`)
+**New in 0.3.X** (and some 0.2.XX dev versions)
 * [Smart_dTerm_Smoothing](https://github.com/emuflight/EmuFlight/wiki/smart-dTerm-smoothing) (Decreases d near small d values. The higher you run smart_dterm_smoothing the more it will attenuate low dTerm values and it will also start attenuating larger dterm values. It smooths dterm by comparing the average of the last two dTerm readings and shrinks dTerm more near small values. `50`=5% as seen in blackbox logs. Because of how this works it can essentially be used as a form of Dmin, removing the annoyance of dterm noise when the quad is hovering while still giving you access to the full dTerm effect to help during quick movements or propwash.)
 * [WitchCraft](https://github.com/emuflight/EmuFlight/wiki/WitchCraft) (Smooths dTerm over time; it may help remove bobble when D acts before P. It averages the last _`x`_ samples of DTerm.)
 * Full PID controller for [Angle and NFE-Racer modes](https://github.com/emuflight/EmuFlight/wiki/Angle-and-NFE-Racer-modes) very similar to the angle controller in silverware (Previously P-only) (Now, technically P&D, no I)
 * Removal of unnecessary Dynamic LPF's
-
-**Next unreleased & in-development Milestone**
 * SPA per axis
 * Gyro and dTerm LPF's per axis
-* `gyro_average` (Averages _`x`_ gyro samples.  Should reduce anomalous gyro spikes) @kumokraft: _In theory I think [it] could help with large quads that have some flex in the arms [...] a possible tool for problematic builds or gyros [...] Cinewhoop? Or anything that has wobbly behaviors?._
-* purge inactive yaw lpf, purge unnecessary dTerm notch
 * `sharpness` for both Helio IMUF and and non-Helio flight controllers
-* Update GUI for 0.3.0+ features
+* rateDynamics
 * vbat compensation
-* Targets
-* Bug fixes
-* Theoretical features being considered.
+* turtle-mode motor power adjustment
+* iDecay v2 (0.3.2+)
+* DBoost (0.3.2+)
+* Simplified iTerm Relax (0.3.2+)
+* CRSF LQ display
