@@ -1,4 +1,4 @@
-## Basic TBS Crossfire LQ Support
+## TBS Crossfire LQ Support
 
 Enable LQ on transmitter. Enable RSSI_ADC in Configurator. Enable RSSI/LQ OSD in Configurator.
 
