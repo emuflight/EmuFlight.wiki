@@ -2,9 +2,11 @@
 
 Enable LQ, Enable RSSI_ADC in Configurator, Enable RSSI/LQ OSD in Configurator 
 
-* mode 0 4hz 0-100 (1xLQ)
-* mode 1 50hz 0-100 (1xLQ)
-* mode 2 150hz 0-300 (3xLQ)
+`set osd_lq_format =` [TBS,MODE,FREQ]
+
+* TBS: LQ 0-300
+* MODE: 2:0-100
+* FREQ: 150HZ:0-100
 
 Blink warning is configurable with CLI `set osd_lq_alarm`. Default is `70` (where 3x70=`210`). 
 
