@@ -10,7 +10,9 @@ example views:
 * MODE: 2:100
 * FREQ: 150HZ:100
 
-Mode-0 (4Hz) and Mode-1 (50Hz), are 0-100.  Mode-2 (150Hz) is 0-300 (0-100 times 3), but you'll never see low numbers if it auto-switches to mode 1.
+LQ Telemetry is sent as 0-100.
+
+Mode-0 (4Hz) and Mode-1 (50Hz), are displayed as 0-100. If OSD Style is set to TBS (osd_lq_format = TBS), then for Mode-2 (150Hz) the LQ is multiplied by 3, but a lower limit of 200 is set, so you'll not see <200 unless it's in mode-1.
 
 Blink warning is configurable with CLI `set osd_lq_alarm`. Default is `70` (where 3x70=`210`). 
 
