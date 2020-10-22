@@ -19,4 +19,4 @@ Configurator is not yet updated, but can be eanbled/positioned with `Unknown 1` 
 
 CLI `get lq` & `get crsf` for options.
 
-This is the first implementation and will likely change as needed.
+This is a "version 1" implementation and will likely change as needed.
