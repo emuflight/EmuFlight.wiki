@@ -1,14 +1,15 @@
 ## TBS Crossfire LQ Support
 
-Enable LQ on transmitter. Enable RSSI_ADC in Configurator. Enable RSSI/LQ OSD in Configurator.
+* Enable LQ on transmitter. Enable RSSI_ADC in Configurator. Enable RSSI/LQ OSD in Configurator.
+* This is a "version 1" implementation and will likely change as needed.
 
 `set osd_lq_format =` [TBS,MODE,FREQ]
 
-example views:
+Example OSD Widgets:
 
-* TBS: LQ 300
-* MODE: 2:100
-* FREQ: 150HZ:100
+* TBS: `LQ 300`
+* MODE: `2:100`
+* FREQ: `150HZ:100`
 
 LQ Telemetry is sent as 0-100.
 
@@ -21,4 +22,4 @@ Configurator is not yet updated, but can be eanbled/positioned with `Unknown 1` 
 
 CLI `get lq` & `get crsf` for options.
 
-This is a "version 1" implementation and will likely change as needed.
+
