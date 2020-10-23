@@ -6,7 +6,7 @@
 * Set OSD Widget style in CLI: `set osd_lq_format =` [TBS,MODE,FREQ] , default is `TBS` for now.
 
 ### Analog:
-* AUX channel is _not_ required for OSD LQ Display. EmuFlight 0.3.2+ will just "see" the LQ telemetry.
+* AUX channel is _not_ required for OSD LQ Display (with modern TX firmware). EmuFlight 0.3.2+ will just "see" the LQ telemetry.
 * If your RSI/LQ continuously blinks, then enable RSSI_ADC in Configurator.
 
 ### DJI:
