@@ -1,8 +1,9 @@
 ## TBS Crossfire LQ Support (0.3.2+)
 
-* Enable RSSI_ADC in Configurator. Enable RSSI/LQ OSD in Configurator. No AUX channel required for OSD LQ Display. Transmitter should be setup for LQ (default).
+* Enable RSSI_ADC in Configurator. No AUX channel required for OSD LQ Display. Transmitter should be setup for LQ (default).
 * This is a "version 1" implementation and will likely change as needed.
 * Set OSD Widget style in CLI: `set osd_lq_format =` [TBS,MODE,FREQ] , default is `TBS` for now.
+* If your RSI/LQ incessantly blinks, then Enable RSSI/LQ OSD in Configurator.
 
 ### Example OSD Widgets:
 
