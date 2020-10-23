@@ -1,6 +1,6 @@
-## TBS Crossfire LQ Support
+## TBS Crossfire LQ Support (0.3.2+)
 
-* Enable LQ on transmitter. Enable RSSI_ADC in Configurator. Enable RSSI/LQ OSD in Configurator. No AUX channel required.
+* Enable RSSI_ADC in Configurator. Enable RSSI/LQ OSD in Configurator. No AUX channel required. Transmitter should be setup for LQ (default).
 * This is a "version 1" implementation and will likely change as needed.
 * Set OSD Widget style in CLI: `set osd_lq_format =` [TBS,MODE,FREQ] , default is `TBS` for now.
 
@@ -24,3 +24,4 @@
 ### Notes
 * Configurator is not yet updated, but Signal-Noise-Ratio and TX-Power can be enabled/positioned with `Unknown 1` & `Unknown 2`.
 * Signal-Noise-Ratio and TX-Power can also be enabled in the OSD.
+* Older EmuFlight (<=0.3.1) does not support LQ and requires SBUS.
