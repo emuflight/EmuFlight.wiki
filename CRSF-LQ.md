@@ -1,4 +1,4 @@
-## TBS Crossfire LQ Support (0.3.2+)
+## TBS Crossfire LQ in OSD Support (0.3.2+)
 
 * This is a "version 1" implementation and will likely change as needed.
 * No AUX channel required for OSD LQ Display.
