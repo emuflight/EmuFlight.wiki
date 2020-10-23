@@ -14,7 +14,7 @@
 * LQ Telemetry is sent as 0-100.
 * Mode-0 (4Hz) is displayed as 0-100, but you are already failsafed.
 * Mode-1 (50Hz) is displayed as 0-100. 
-* Mode-2 display depends on OSD Widget style (`osd_lq_format`): If set to `MODE` or `FREQ`, then it displays as 0-100. If `TBS` (default), then it displays as 0-300, but with a lower limit of 200.  This will likely change.
+* Mode-2 (150Hz) display depends on OSD Widget style (`osd_lq_format`): If set to `MODE` or `FREQ`, then it displays as 0-100. If `TBS` (default), then it displays as 0-300, but with a lower limit of 200.  This will likely change.
 
 ### Options
 * Blink warning is configurable with CLI `set osd_lq_alarm`. Default is `70` (where 3x70=`210`). 
