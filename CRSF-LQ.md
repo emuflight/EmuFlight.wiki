@@ -22,4 +22,5 @@
 * CLI `get lq` & `get crsf` for options.
 
 ### Notes
-* Configurator is not yet updated, but can be enabled/positioned with `Unknown 1` & `Unknown 2`.
+* Configurator is not yet updated, but Signal-Noise-Ratio and TX-Power can be enabled/positioned with `Unknown 1` & `Unknown 2`.
+* Signal-Noise-Ratio and TX-Power can also be enabled in the OSD.
