@@ -23,7 +23,7 @@ DJI does not currently support scales that distinguish between 150hz or 50hz mod
 	* RFMD0 i.e. 4hz mode:  N/A
 	* **TBS defined “turn around” criteria**:  `70`
 
-### Crossfire LQ can be displayed in THREE different ways which can be selected via CLI commands:
+### Crossfire LQ can be displayed in OSD _three_ different ways:
 #### TBS (_default_)
 * CLI command: `set osd_lq_format = TBS`
 * Example OSD Widget: `LQ 300`
