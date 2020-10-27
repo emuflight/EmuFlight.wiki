@@ -23,6 +23,7 @@
  - [Angle/Horizon and NFE-Racer Modes](Angle-and-NFE-Racer-modes)
  - [Rate Dynamics](Rate-Dynamics)
  - [CRSF LQ](CRSF-LQ)
+ - [DShot 2400/4800](DShot)
 
 # EmuFlight Community Presets
  - [Presets](Presets)
