@@ -10,13 +10,13 @@
 * BiQuad over-filtering could be a problem though and having to much of a good thing isn't necessarily good for flying.
 * dTerm BiQuad may be more tolerant of high dTerm values and propeller damage.
 
-### Filter tuning is a must
+### Filter tuning is a must!
 * Over-filtering can cause problems.
 * Under-filtering can cause problems.
 * EmuFlight stock defaults are fair for a 5" standard-frame quadcopter, but generally over-filter.
 * The goal of filter tuning is to have a quad-specific tune that is neither over-filtered not under-filtered.
 
-Notable Filtering resources:
+### Notable Filtering resources:
  - https://oscarliang.com/betaflight-filtering/
  - https://github.com/betaflight/betaflight/wiki/Gyro-&-Dterm-filtering-recommendations
  - https://www.propwashed.com/notch-filter-practical-guide/
