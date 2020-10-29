@@ -13,7 +13,7 @@
 * Over-filtering can cause problems.
 * Under-filtering can cause problems.
 * EmuFlight stock defaults are fair for a 5" standard-frame quadcopter, but generally over-filter.
-* The goal of filter tuning is to have a quad-specific tune that is neither over-filtered not under-filtered.
+* The goal of filter tuning is to have a quad-specific tune that is neither over-filtered nor under-filtered.
 
 ### Notable Filtering resources:
  - https://oscarliang.com/betaflight-filtering/
