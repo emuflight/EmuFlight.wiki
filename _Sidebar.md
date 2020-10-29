@@ -5,25 +5,27 @@
  - [Installation](Installing-EmuFlight)
  - [What makes EmuFlight different?](What-makes-EmuFlight-different%3F)
  - [Why use EmuFlight?](Why-use-EmuFlight%3F)
-
-# Features and Tuning
-
- - [PT1 or BiQuad?](Pt1-or-Biquad)
- - [IMUF](IMUF)
- - [Sharpness](Sharpness)
  - [Helio Filtering](Helio-Filtering)
- - [i-Decay](i_decay)
- - [i-Term Relax / windup](iTerm-Relax)
- - [EmuBoost / DBoost](Emu-Boost)
- - [TPA](TPA)
- - [SPA](SPA)
- - [RC Smoothing](RC-Smoothing)
- - [Smart dTerm Smoothing](smart-dTerm-smoothing)
- - [WitchCraft](WitchCraft)
+
+# Features
+
  - [Angle/Horizon and NFE-Racer Modes](Angle-and-NFE-Racer-modes)
- - [Rate Dynamics](Rate-Dynamics)
  - [CRSF LQ](CRSF-LQ)
  - [DShot 2400/4800](DShot)
+ - [EmuBoost / DBoost](Emu-Boost)
+ - [i-Decay](i_decay)
+ - [i-Term Relax / windup](iTerm-Relax)
+ - [Rate Dynamics](Rate-Dynamics)
+ - [RC Smoothing](RC-Smoothing)
+ - [Smart dTerm Smoothing](smart-dTerm-smoothing)
+ - [SPA](SPA)
+ - [TPA](TPA)
+ - [WitchCraft](WitchCraft)
+
+# Filters
+ - [PT1 or BiQuad?](Pt1-or-Biquad)
+ - [Q & W](IMUF)
+ - [Sharpness](Sharpness)
 
 # EmuFlight Community Presets
  - [Presets](Presets)
