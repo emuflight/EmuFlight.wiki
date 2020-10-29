@@ -4,7 +4,7 @@
 ### Tuning
 * EmuFlight stock defaults are fair for a 5" standard-frame quadcopter, but generally over-filter.
 * Defaults have Matrix enabled as well as 2 dTerm LPF's, which again may be overfiltering.
-* The goal of filter tuning is to have a quad-specific tune that is neither over-filtered not under-filtered.
+* The goal of filter tuning is to have a quad-specific tune that is neither over-filtered nor under-filtered.
 
 ### Many options (0.3.X)
 * Often it is found that with Matrix enabled, only one dTerm LPF is required.
