@@ -1,7 +1,7 @@
 ### Should I use a PT1 or BIQUAD on the dterm?
 * Some quadcopters seem to be happier with a PT1 while other quadcopters seem to prefer a BiQuad.
 * gyro and dTerm LPF type can be set independently. 
-* Generally the PT1 seems to produce less problems than the BIQUAD, but in certain circumstances the BIQUAD is better.
+* Generally the PT1 seems to produce less problems than the BiQuad, but in certain circumstances the BiQuad is better.
 * PT1 filters less and therefore has less latency.
 * PT1 may be more responsive.
 * dTerm PT1 may be less tolerant of high dTerm values and propeller damage.
