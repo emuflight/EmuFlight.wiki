@@ -26,6 +26,7 @@
  - [PT1 or BiQuad?](Pt1-or-Biquad)
  - [Q & W](IMUF)
  - [Sharpness](Sharpness)
+ - [Matrix](Matrix)
 
 # EmuFlight Community Presets
  - [Presets](Presets)
