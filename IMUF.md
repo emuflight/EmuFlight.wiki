@@ -9,17 +9,17 @@ Think of Q as “Trust”. The more you “trust” the gyro measurement, the le
 
 ***@nerdCopter tip:***  Clean gyros and clean builds tend to use higher Q's, but noisy builds or bad gyros tend to need lower Q values.  Helio/Strix can use higher Q's out of the box just due to it's excellent filtering capability. E.g 7000±.
 
+## Sharpness (0.3.X+)
+EmuFlight has also introduced Sharpness to reduce over-filtering.  Please see the [Sharpness](https://github.com/emuflight/EmuFlight/wiki/Sharpness) article as it has direct affect on Q.
+
 ## W
 W is the amount of gyro readings which the IMUF filter looks at to determine its filter. Lower W gives a sharper stick feel. Larger craft prefer a higher W value. Increasing W does not increase delay in the filter, instead it just increases the window of gyro readings from the past that the filter looks at to make its calculations. The default for a typical 5" quadcopter is 32. Generally, racers may prefer a lower W while freestylers may prefer a larger W. While a lower W may reduce smoothness, it may also assist in cutting through heavy winds -- consider using profiles for low-wind vs high-wind days.
 
-## Sharpness
-EmuFlight has also introduced Sharpness to reduce over-filtering.  Please see the [Sharpness](https://github.com/emuflight/EmuFlight/wiki/Sharpness) article.
-
-
-***
-
+***@nerdCopter tip:***  Learning from others, it's now common knowledge that smaller quads prefer lower W and larger quads prefer larger W.  `imuf_w=32` is good default for 5", while for 6" i personally use `64` and 7" i use `128`.  @3Dracingman suggested `10` for whoops. We tend to use values divisible by 8, but there is no hard-rule. You could use any value and range as desired. Increasing W also assists with smoothing out nose dips on throttle blip.
 
 ***@Skylion Tip:*** W seems to have more of a correlation to the size of your craft and the style of your flying than anything. So for example if your tuning a tiny whoop/toothpick/micro2"-3" your W will feel good anywhere between 16-48, 4"-6" can be happy anywhere between 16-64, 7"+ tend to be happy from 64-256, X-Class will like 300+, the bigger the props the higher the W. Also if you're racing you will probably prefer a lower W than if your freestyling. Also I've found that W likes to be set to a multiple of 8 but I highly suggest going back and forth and choosing the W setting that flies best for you.
+
+
 
 ## Tuning Flowchart
 Use the following Flowchart for basic PID tuning.  Start by disabling Dynamic-Filter, TPA, Anti-Gravity, SPA, EmuBoost, Sharpness & for older versions, FeedForward while achieving a good tune.  Then re-enable or modify features as needed for further fine-tuning.
