@@ -12,10 +12,11 @@
 * Matrix may placed over the motor-noise spikes to remove dTerm noise from gyro; However,
 * Matrix may also be placed above motor-noise spike to clean-up only high frequency noise.
 
-### Values
-* Matrix Q is the width of the dynamic per-axis notches. Higher value is a narrower notch, while smaller values are a wider notch.
+### Variables and Values
+* Matrix Q (`dynamic_gyro_notch_q`) is the width of the dynamic per-axis notches. Higher value is a narrower notch, while smaller values are a wider notch. Range: 1-1000. Default: `300`.
 * Smaller values (wider notches) are more latent than larger values (narrower notches).
-* Matrix Min is the lowest value that a notch's cutoff may exist.
-* Matrix Max (0.3.2) (CLI only) is the highest value that a cutoff may exist.
+* Matrix Min (`dynamic_gyro_notch_min_hz`) is the lowest value that a notch's cutoff may exist. Range: 30-1000. Default: `150`.
+* Matrix Max (`dynamic_gyro_notch_max_hz`) [0.3.2+ / CLI only] is the highest value that a cutoff may exist. Range: 600-1000. Default: `600`.
 
-
+***
+![Paweł Spychalski matrix Screenshot](images/Screenshot_Matrix.jpg)
