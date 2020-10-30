@@ -23,7 +23,7 @@
  - [WitchCraft](WitchCraft)
 
 # Filters
- - [PT1 or BiQuad?](Pt1-or-Biquad)
+ - [LowPassFilters (LPF)](LowPassFilters)
  - [Q & W](IMUF)
  - [Sharpness](Sharpness)
  - [Matrix](Matrix)
