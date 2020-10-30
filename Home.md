@@ -11,7 +11,7 @@
  
 ## In-Flux Defaults
 
-Default settings as well as CLI commands have changed from one version to the next. We try to list these under the Version Release Notes but not always get them all. A recommended method to keep track of configuration and changes is:
+Default settings as well as CLI commands have changed from one version to the next. We try to list these under the version Release-Notes. A recommended method to keep track of configurations and changes is:
 * Save both a `diff all` and `dump all` from your quads before updating.
 * Save a `dump all` containing defaults for each freshly flashed EmuFlight version and save such with "defaults" in the filename.
 
@@ -20,7 +20,7 @@ Releases can be found here: [https://github.com/emuflight/EmuFlight/releases](ht
 
 ## Configuration Tool
 To configure EmuFlight you should use the latest stable emuflight-configurator GUI tool (Windows/OSX/Linux) that can be found here:
-[https://github.com/emuflight/EmuConfigurator/releases](https://github.com/emuflight/EmuConfigurator/releases)
+[https://github.com/emuflight/EmuConfigurator/releases](https://github.com/emuflight/EmuConfigurator/releases).  EmuConfigurator also has a small [Wiki](https://github.com/emuflight/EmuConfigurator/wiki) of it's own.
 
 ## Other Tools
 Here is a few other tools that may help in the process of installing EmuFlight:
