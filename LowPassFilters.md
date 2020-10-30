@@ -1,3 +1,9 @@
+### Low-Pass Filter (LPF) tuning is a must!
+* Over-filtering can cause problems.
+* Under-filtering can cause problems.
+* EmuFlight stock defaults are fair for a 5" standard-frame quadcopter, but generally over-filter.
+* The goal of filter tuning is to have a quad-specific tune that is neither over-filtered nor under-filtered.
+
 ### Should I use a PT1 or BIQUAD on the dterm?
 * Some quadcopters seem to be happier with a PT1 while other quadcopters seem to prefer a BiQuad.
 * gyro and dTerm LPF type can be set independently. 
@@ -8,12 +14,6 @@
 * BiQuad filters more thoroughly and therefore may have more latency.
 * BiQuad over-filtering could be a problem though and having to much of a good thing isn't necessarily good for flying.
 * dTerm BiQuad may be more tolerant of high dTerm values and propeller damage.
-
-### Filter tuning is a must!
-* Over-filtering can cause problems.
-* Under-filtering can cause problems.
-* EmuFlight stock defaults are fair for a 5" standard-frame quadcopter, but generally over-filter.
-* The goal of filter tuning is to have a quad-specific tune that is neither over-filtered nor under-filtered.
 
 ### Notable Filtering resources:
  - https://oscarliang.com/betaflight-filtering/
