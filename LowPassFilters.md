@@ -4,7 +4,7 @@
 * EmuFlight stock defaults are fair for a 5" standard-frame quadcopter, but generally over-filter.
 * The goal of filter tuning is to have a quad-specific tune that is neither over-filtered nor under-filtered.
 
-### Should I use a PT1 or BIQUAD on the dterm?
+### Should I use a PT1 or BIQUAD?
 * Some quadcopters seem to be happier with a PT1 while other quadcopters seem to prefer a BiQuad.
 * gyro and dTerm LPF type can be set independently. 
 * Generally the PT1 seems to produce less problems than the BiQuad, but in certain circumstances the BiQuad is better.
