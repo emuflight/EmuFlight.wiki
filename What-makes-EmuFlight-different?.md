@@ -45,3 +45,8 @@ EmuFlight is a fork of ButterFlight that has had many additions making it worthy
 * DBoost (0.3.2+)
 * Simplified iTerm Relax (0.3.2+)
 * CRSF LQ display
+
+**0.3.3+** (not released)
+* Ability to turn off Kalman predictor (but why would you want to?) `set imuf_w` < 3.
+* osd_task_frequency - add optional high frame-rate on screen display. default(historical)=60. PAL=125, NTSC=50.
+
