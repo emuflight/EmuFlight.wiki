@@ -47,6 +47,13 @@ EmuFlight is a fork of ButterFlight that has had many additions making it worthy
 * CRSF LQ display
 
 **0.3.3+** (not released)
+* LQ widget style selection is OSD.
 * Ability to turn off Kalman predictor (but why would you want to?) `set imuf_w` < 3.
-* osd_task_frequency - add optional high frame-rate on screen display. default(historical)=60. PAL=125, NTSC=50.
+* Fix rateDynamics to feel identical no matter the TX/RX frequency.
+* Backport of: add optional high frame-rate on screen display. (`osd_task_frequency` default(historical)=60. PAL=125, NTSC=50.)
+* Backport of: only enable PINIOBOX task when needed.
+* Backport of: add option to display the on screen display logo on arming. (`osd_logo_on_arming`,`osd_logo_on_arming_duration`)
+* Backport of: restructure crossfire frame processing and channel handling to prevent erroneous dropped frames.
+
+
 
