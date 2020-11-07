@@ -8,7 +8,7 @@
 
 ### Many options (0.3.X)
 * Often it is found that with Matrix enabled, only one dTerm LPF is required.
-* Often it is found that with Matrix disabled, two dTerm LPF's are required.
+* Often it is found that with Matrix disabled, two dTerm LPF's are required. (But this may vary, especially on Helio/Strix.)
 * Matrix may placed over the motor-noise spikes to remove dTerm noise from gyro; However,
 * Matrix may also be placed above motor-noise spike to clean-up only high frequency noise.
 
