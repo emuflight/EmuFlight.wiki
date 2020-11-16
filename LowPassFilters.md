@@ -19,3 +19,7 @@
  - https://oscarliang.com/betaflight-filtering/
  - https://github.com/betaflight/betaflight/wiki/Gyro-&-Dterm-filtering-recommendations
  - https://www.propwashed.com/notch-filter-practical-guide/
+
+***
+Although not precise, this image represents the basic idea of LPF tuning:
+![Basic LPF Theory](https://github.com/emuflight/EmuFlight/wiki/images/basic_theory.png)
