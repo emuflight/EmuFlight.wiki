@@ -3,7 +3,7 @@
 
 ### Tuning
 * EmuFlight stock defaults are fair for a 5" standard-frame quadcopter, but generally over-filter.
-* Defaults have Matrix enabled as well as 2 dTerm LPF's, which again may be overfiltering.
+* Defaults have Matrix enabled as well as 2 dTerm LPF's, which again may be overfiltering. (Helio is disabled by default.)
 * The goal of filter tuning is to have a quad-specific tune that is neither over-filtered nor under-filtered.
 
 ### Many options (0.3.X)
