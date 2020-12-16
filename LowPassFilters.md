@@ -15,6 +15,9 @@
 * BiQuad over-filtering could be a problem though and having to much of a good thing isn't necessarily good for flying.
 * dTerm BiQuad may be more tolerant of high dTerm values and propeller damage.
 
+### Should I use 1 or 2 dTerm LPF's?
+* Depends on your quad's physical characteristics or if you use [Matrix](https://github.com/emuflight/EmuFlight/wiki/Matrix) Filter.
+
 ### Notable Filtering resources:
  - https://oscarliang.com/betaflight-filtering/
  - https://github.com/betaflight/betaflight/wiki/Gyro-&-Dterm-filtering-recommendations
