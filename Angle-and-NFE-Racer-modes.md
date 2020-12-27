@@ -4,7 +4,7 @@ ONLY IN 0.3.0 AND LATER
 
 Angle mode in EmuFlight has taken a lot of influence from SilverWare angle code. As such EmuFlight has advanced angle mode features only found in EmuFlight and SilverWare. 
 
-## Angle PIDs
+### Angle PIDs
 
 Angle mode has high and low PIDs. This referrers to high error and low error, aka high error is from crashes or very, very abrupt stick movements. The reason why there are low and high PIDs is simple, it removes most of issues that happen when crashing or bumping into things in Angle mode. This means you are far less likely to get sucked against a wall or get thrown off at a weird angle.
 
@@ -28,9 +28,11 @@ set f_angle = 40
 set angle_expo = 10
 ```
 
+### NFE on switch
 0.3.3 Adds NFE on an aux-mode switch rather than profile option.
 
-0.3.3 Adds "Mix Roll and Yaw". a.k.a "Dual Axis Steering".  Mix roll stick into yaw, or yaw stick into roll. This is something usually done on the radio, but our slightly different method vs the radio method seems to have benefit especially for crash recovery. It is really good for top angle whoop racing pilots. Also adds roll pitch magnitude expo. Roll pitch magnitude expo adds an expo to your roll and pitch when the magnitude of pitch and roll are greater than 1.0f. Then it applies extra expo to these sticks and reduces the max value of both pitch and roll. 
+### Mix Roll and Yaw
+0.3.3 Adds the ability to mix roll and yaw -- a.k.a "Dual Axis Steering".  Mix roll stick into yaw, or yaw stick into roll. This is something usually done on the radio, but our slightly different method vs the radio method seems to have benefit especially for crash recovery. It is really good for top angle whoop racing pilots. Also adds roll pitch magnitude expo. Roll pitch magnitude expo adds an expo to your roll and pitch when the magnitude of pitch and roll are greater than 1.0f. Then it applies extra expo to these sticks and reduces the max value of both pitch and roll. 
 
 ```
 # get add_
