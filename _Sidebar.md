@@ -37,6 +37,7 @@
  - [Beeper Problems](Beeper-Problems)
  - [OSD font/logo/crosshair Problems](OSD_font_logo)
  - [VTX PINIO User1 / Pit Mode](VTX-PINIO-User1)
+ - [VTX power on switch](VTX-Power-on-switch)
  - [Building Targets](Building)
  - [GPS Lock Bypass](GPS-Lock-Bypass)
  - [DJI compatibility](DJI)
