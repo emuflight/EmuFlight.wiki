@@ -17,6 +17,7 @@
  - [i-Decay](i_decay)
  - [i-Term Relax / windup](iTerm-Relax)
  - [Rate Dynamics](Rate-Dynamics)
+ - [Motor Mixers / Thrust Linearization](Motor-Mixers-and-Thrust-Linearization)
  - [RC Smoothing](RC-Smoothing)
  - [Smart dTerm Smoothing](smart-dTerm-smoothing)
  - [SPA](SPA)
