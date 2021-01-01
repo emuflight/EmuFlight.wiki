@@ -13,6 +13,7 @@
  - [CRSF LQ](CRSF-LQ)
  - [DShot 2400/4800](DShot)
  - [EmuBoost / DBoost](Emu-Boost)
+ - [Feathered PIDs](Feathered-PIDs)
  - [i-Decay](i_decay)
  - [i-Term Relax / windup](iTerm-Relax)
  - [Rate Dynamics](Rate-Dynamics)
