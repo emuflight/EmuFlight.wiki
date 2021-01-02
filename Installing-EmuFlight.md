@@ -20,7 +20,7 @@ Pre-Release firmware may be found by enabling `Show unstable releases` and selec
 
 A extra few steps are needed in the case of the Helio Spring and Strix F10 boards after flashing the firmware in the steps above.
 
-1. Download The [IMU-F Updater Tool](https://github.com/emuflight/imu-f/releases/download/RC9b/HELIO-IMU-F-Updater.zip) and extract the contents of the zip file to your computer.
+1. Download The [IMU-F Updater Tool](https://github.com/emuflight/imu-f/releases/download/209/HELIO-IMU-F-Updater.zip) and extract the contents of the zip file to your computer.
 2. Open the .exe file
 3. Type or select COM port and hit Connect, you should be presented with information on the board and IMU-F version.
 
