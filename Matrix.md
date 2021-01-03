@@ -20,5 +20,5 @@
 
 ***
 ![Paweł Spychalski matrix Screenshot](images/Screenshot_Matrix.jpg)
-Matrix Introduction, by Paweł: https://youtu.be/7s8ZeP135uI
-How it Works, by Paweł: https://youtu.be/w0QsVIXYWCE
+* Matrix Introduction, by Paweł: https://youtu.be/7s8ZeP135uI
+* How it Works, by Paweł: https://youtu.be/w0QsVIXYWCE
