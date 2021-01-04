@@ -34,6 +34,10 @@ set angle_expo = 10
 ### Mix Roll and Yaw
 0.3.3 Adds the ability to mix roll and yaw -- a.k.a "Dual Axis Steering".  Mix roll stick into yaw, or yaw stick into roll. This is something usually done on the radio, but our slightly different method vs the radio method seems to have benefit especially for crash recovery. It is really good for top angle whoop racing pilots. Also adds roll pitch magnitude expo. Roll pitch magnitude expo adds an expo to your roll and pitch when the magnitude of pitch and roll are greater than 1.0f. Then it applies extra expo to these sticks and reduces the max value of both pitch and roll. 
 
+* `add_yaw_to_roll` will add some yaw movement into roll-stick-input.
+* `add_roll_to_yaw` will add some roll movement into yaw-stick-input.
+
+
 ```
 # get add_
 add_roll_to_yaw = 0
