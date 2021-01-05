@@ -1,9 +1,9 @@
 ## TBS Crossfire LQ in OSD Support (0.3.2+)
 
-* This is a "version 1" implementation and will likely change as needed.
 * Enable RSSI/LQ OSD in Configurator.
 * Transmitter should be setup for LQ (default).
-* Set OSD Widget style in CLI: `set osd_lq_format =` [TBS,MODE,FREQ] , default is `TBS` for now.
+* Set OSD Widget style in CLI: `set osd_lq_format =` [`SCALE`,`TBS`,`MODE`,`FREQ`,`SIMPLE`].
+* 0.3.2 defaults to `TBS`, while 0.3.3+ defaults to `SCALE`.
 
 ### Analog:
 * AUX channel is _not_ required for OSD LQ Display (with modern TX firmware). EmuFlight 0.3.2+ will just "see" the LQ telemetry.
@@ -23,14 +23,23 @@ DJI does not currently support scales that distinguish between 150hz or 50hz mod
 	* RFMD0 i.e. 4hz mode:  N/A
 	* **TBS defined “turn around” criteria**:  `70`
 
-### Crossfire LQ can be displayed in OSD _three_ different ways:
-#### TBS (_default_)
-* CLI command: `set osd_lq_format = TBS`
+### Crossfire LQ can be displayed different styles in OSD:
+
+#### SCALE (Only in 0.3.3+; _default_ in 0.3.3)
+* CLI command: `set osd_lq_format = SCALE`
 * Example OSD Widget: `LQ 300`
-* RFMD2 i.e. 150hz mode: `LQ 200-300` *this may change slightly in the future
+* RFMD2 i.e. 150hz mode: `LQ 170-300`
 * RFMD1 i.e. 50hz mode: `LQ 0-100`
 * RFMD0 i.e. 4hz mode: `LQ 0-100` **note:** you will never see these values unless you explicitly setup your system for them. They're not really applicable to flying quads.
-* **TBS defined "turn around" criteria**: `LQ 70`
+* **TBS defined "turn around" criteria**: `LQ 70` where 70 scaled-out is 262
+
+#### TBS (_default_ in 0.3.2)
+* CLI command: `set osd_lq_format = TBS`
+* Example OSD Widget: `LQ 300`
+* RFMD2 i.e. 150hz mode: `LQ 200-300`
+* RFMD1 i.e. 50hz mode: `LQ 0-100`
+* RFMD0 i.e. 4hz mode: `LQ 0-100` **note:** you will never see these values unless you explicitly setup your system for them. They're not really applicable to flying quads.
+* **TBS defined "turn around" criteria**: `LQ 70` where 70x3 is 210.
 
 #### MODE
 * CLI command: `set osd_lq_format = MODE`
@@ -47,6 +56,14 @@ DJI does not currently support scales that distinguish between 150hz or 50hz mod
 * RFMD1 i.e. 50hz mode: `50HZ:0 - 50HZ:100`
 * RFMD0 i.e. 4hz mode: `4HZ:0 - 4HZ:100` **note:** you will never see these values unless you explicitly setup your system for them. They're not really applicable to flying quads.
 * **TBS defined "turn around" criteria**: `50HZ:70`
+
+#### SIMPLE (only in 0.3.3+)
+* CLI command: `set osd_lq_format = SIMPLE`
+* Example OSD Widget: `LQ 100`
+* RFMD2 i.e. 150hz mode: `LQ0-100`
+* RFMD1 i.e. 50hz mode: `LQ 0-100`
+* RFMD0 i.e. 4hz mode: `LQ 0-100` **note:** you will never see these values unless you explicitly setup your system for them. They're not really applicable to flying quads.
+* **TBS defined "turn around" criteria**: `LQ 70`
 
 ### Options
 * Blink warning is configurable with CLI `set osd_lq_alarm`. Default is `70` (where 3x70=`210`). 
