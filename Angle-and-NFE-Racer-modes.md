@@ -34,19 +34,19 @@ set angle_expo = 10
 ### Mix Roll and Yaw
 0.3.3 Adds the ability to mix roll and yaw -- a.k.a "Dual Axis Steering".  Mix roll stick into yaw, or yaw stick into roll. This is something usually done on the radio, but our slightly different method vs the radio method seems to have benefit especially for crash recovery. It is really good for top angle whoop racing pilots. Also adds roll pitch magnitude expo. `das_magnitude_expo` adds an expo to your roll and pitch when the magnitude of pitch and roll are greater than 1.0f. Then it applies extra expo to these sticks and reduces the max value of both pitch and roll. 
 
-\* _full-release 0.3.3 fixes the naming scheme since there has been feedback and confusion on the pre-release:_ `das_roll_with_yaw_input` & `das_yaw_with_roll_input`, not `add_roll_to_yaw` nor `add_yaw_to_roll`.
+\* _full-release 0.3.3 will fix the naming scheme since there has been feedback and confusion on the pre-release, but names are still in contention at the moment.
 
+pre-release:
 ```
-# get das
-das_roll_with_yaw_input = 0
+add_roll_in_yaw = 0
 rateprofile 0
 Allowed range: 0 - 100
 
-das_yaw_with_roll_input = 0
+add_yaw_in_roll = 0
 rateprofile 0
 Allowed range: 0 - 100
 
-das_magnitude_expo = 0
+roll_pitch_mag_expo = 0
 rateprofile 0
 Allowed range: 0 - 250
 ```
