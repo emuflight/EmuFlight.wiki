@@ -32,11 +32,25 @@ set angle_expo = 10
 0.3.3 Adds NFE on an aux-mode switch rather than profile option.
 
 ### Mix Roll and Yaw
-0.3.3 Adds the ability to mix roll and yaw -- a.k.a "Dual Axis Steering".  Mix roll stick into yaw, or yaw stick into roll. This is something usually done on the radio, but our slightly different method vs the radio method seems to have benefit especially for crash recovery. It is really good for top angle whoop racing pilots. Also adds "roll pitch magnitude expo" which adds an expo to your roll and pitch when the magnitude of pitch and roll are greater than 1.0f. Then it applies extra expo to these sticks and reduces the max value of both pitch and roll. 
+0.3.3 Adds the ability to mix roll and yaw -- a.k.a "Dual Axis Steering".  Mix roll stick into yaw, or yaw stick into roll. This is something usually done on the radio, but our slightly different method vs the radio method seems to have benefit especially for crash recovery. It is really good for top angle whoop racing pilots.
 
-\* _full-release 0.3.3 will fix the naming scheme since there has been feedback and confusion on the pre-release, but names are still in contention at the moment.
+Independent but useful, also adds "roll pitch magnitude expo" which adds an expo to your roll and pitch when the magnitude of pitch and roll are greater than 1.0f. Then it applies extra expo to these sticks and reduces the max value of both pitch and roll. 
 
-pre-release:
+\* full-release 0.3.3 fixes the naming scheme since there has been feedback and confusion on the pre-release.
+
+release 0.3.3:
+```
+# get das
+das_yaw_with_roll_input = 0
+rateprofile 0
+Allowed range: 0 - 100
+
+das_roll_with_yaw_input = 0
+rateprofile 0
+Allowed range: 0 - 100
+```
+
+pre-release 0.3.3:
 ```
 add_roll_in_yaw = 0
 rateprofile 0
@@ -45,7 +59,10 @@ Allowed range: 0 - 100
 add_yaw_in_roll = 0
 rateprofile 0
 Allowed range: 0 - 100
+```
 
+both:
+```
 roll_pitch_mag_expo = 0
 rateprofile 0
 Allowed range: 0 - 250
