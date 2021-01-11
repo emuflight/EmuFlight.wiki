@@ -45,3 +45,32 @@ Default value: OFF
 ```
 
 For more information, please see all notes, graphs and discussions in the Pull Request: https://github.com/emuflight/EmuFlight/pull/398
+
+Suggested starting values for Thrust Linearization:
+| Make/Model  | Size  | TL Low  | TL High |
+|---|---|:---:|:---:|
+| T-Motor F80 | 2408 | 75 | 45 |
+| iFlight Xing | 2306 | 75 | 30 |
+| HGLRC FD | 2408 | 70 | 25 |
+| NewBeedrone Flow | 2306.5 | 70 | 30 |
+| LeDrib | 2306 | 65 | 15 |
+| Bardwell | 2407 | 65 | 30 |
+| AmaxInno | 2306 | 65 | 40 |
+| FlashHobby Arthur | 2207.5 1900kv | 60 | 30 |
+| T-Motor Blackbird | 2207 | 60 | 15 |
+| iFlight Xing | 2206 | 60 | 30 |
+| Pyrodrone Hyperlite | 2207.5 | 60 | 25 |
+| Pyrodrone Hyperlite | 2208.5 | 55 | 25 |
+| ZoeFPV | 2010 | 60 | 25 |
+| RCINPower | 2205 | 60 | 15 |
+| ZoeFPV | 2205 | 60 | 5 |
+| AmaxInno | 2305 | 63 | 25 |
+| RCX V2 | 2205 | 50 | 15 |
+| Proton X | 2204 | 50 | 0 |
+| SunnySky | 2204 | 50 | 0 |
+| Flywoo | 2207.5 1860kv | 40 | 20 |
+| T-motor BMS | 2306.5 2000kv | 60 | 29 |
+| T-Motor F90 | 2806.5 | 70 | 60 |
+| Emax Eco II | 2807 | 75 | 95 |
+
+\* Credit to Ryan Harrel (MiniQuadBenchTest) and Ethan Bayer (MicroMotorTest) for the thrust curve data from which these values were derived.
