@@ -58,5 +58,5 @@ EmuFlight is a fork of ButterFlight that has had many additions making it worthy
 * Added CRSF style `SCALE` for 170-300, and `SIMPLE` for 0-100 (a.k.a `100 for Days`)
 * Backports of many enhancements, please check release notes.
 
-***0.4.0+*
+**0.4.0+** (not yet released)
 * Optional features: New Motor Mixer, Thrust Linearization and Throttle Linearization.
