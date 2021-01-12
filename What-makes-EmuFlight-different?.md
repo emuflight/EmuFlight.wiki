@@ -46,14 +46,17 @@ EmuFlight is a fork of ButterFlight that has had many additions making it worthy
 * Simplified iTerm Relax (0.3.2+)
 * CRSF LQ display
 
-**0.3.3+** (not released)
-* LQ widget style selection is OSD.
-* Ability to turn off Kalman predictor (but why would you want to?) `set imuf_w` < 3.
-* Fix rateDynamics to feel identical no matter the TX/RX frequency.
-* Backport of: add optional high frame-rate on screen display. (`osd_task_frequency` default(historical)=60. PAL=125, NTSC=50.)
-* Backport of: only enable PINIOBOX task when needed.
-* Backport of: add option to display the on screen display logo on arming. (`osd_logo_on_arming`,`osd_logo_on_arming_duration`)
-* Backport of: restructure crossfire frame processing and channel handling to prevent erroneous dropped frames.
+**0.3.3+**
+* [Mix Roll and Yaw](https://github.com/emuflight/EmuFlight/wiki/Angle-and-NFE-Racer-modes#mix-roll-and-yaw) (a.k.a Dual Axis Steering) 
+* NFE on an aux-mode switch.
+* `set show_altered_rc = ON` in order to see what your RC looks like (in Configurator).
+* Make rateDynamics feel the same irregardless of RX rate
+* Immersion RC Ghost protocol
+* [VTX power on an aux-mode switch](https://github.com/emuflight/EmuFlight/wiki/VTX-Power-on-switch) (CLI only)
+* Ability to turn off Kalman prediction, but why would you want to? `set imuf_w = ` <= `2` to see why Kalman is better.
+* LQ widget style selection in OSD.
+* Added CRSF style `SCALE` for 170-300, and `SIMPLE` for 0-100 (a.k.a `100 for Days`)
+* Backports of many enhancements, please check release notes.
 
-
-
+***0.4.0+*
+* Optional features: New Motor Mixer, Thrust Linearization and Throttle Linearization.
