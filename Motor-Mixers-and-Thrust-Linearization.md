@@ -1,7 +1,7 @@
 ## Motor Mixers and  Thrust Linearization
 
 ### 0.4.0+
-The new mixers and linearizations are independent functions but are used together to provide a preferred fly-style. Code and ideas from Tyler Corleone and QuickFlash.
+The new mixers and linearizations are independent functions but may be used together to provide a preferred fly-style. Code and ideas from Tyler Corleone and QuickFlash.
 
 ### Motor Mixer notes:
 - `LEGACY` is the mixer we have always had. (Note: for 100% legacy-mode, `linear_throttle` should be `OFF` and `linear_thrust_high_output` should be `0`; However, pilots are welcome to use both Thrust-Linearization and Throttle-Linearization.)
