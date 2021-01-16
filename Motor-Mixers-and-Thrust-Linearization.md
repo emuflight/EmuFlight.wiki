@@ -49,6 +49,12 @@ For more information, please see all notes, graphs and discussions in the Pull R
 Suggested starting values for Thrust Linearization:
 | Make/Model  | Size  | TL Low  | TL High |
 |---|---|:---:|:---:|
+| NewBeeDrone Brushed Gold | 19700kv | 70 | 45 |
+| NewBeeDrone Brushed Unicorn | 25500kv | 70 | 45 |
+| Generic  | 1102 | 45 | 30 |
+| DongXingWei | 1103 8000kv | 40 | 25 |
+| Generic | 1105 | 75 | 35 |
+| iFlight Xing | 1202 8000kv | 75 | 35|
 | ZoeFPV | 2010 | 60 | 25 |
 | Proton X | 2204 | 50 | 0 |
 | SunnySky | 2204 | 50 | 0 |
@@ -58,19 +64,19 @@ Suggested starting values for Thrust Linearization:
 | iFlight Xing | 2206 | 60 | 30 |
 | T-Motor Blackbird | 2207 | 60 | 15 |
 | Pyrodrone Hyperlite | 2207.5 | 60 | 25 |
+| Flywoo | 2207.5 1860kv | 40 | 20 |
+| FlashHobby Arthur | 2207.5 1900kv | 60 | 30 |
 | Pyrodrone Hyperlite | 2208.5 | 55 | 25 |
 | AmaxInno | 2305 | 63 | 25 |
 | LeDrib | 2306 | 65 | 15 |
 | AmaxInno | 2306 | 65 | 40 |
 | iFlight Xing | 2306 | 75 | 30 |
 | NewBeedrone Flow | 2306.5 | 70 | 30 |
+| T-motor BMS | 2306.5 2000kv | 60 | 29 |
 | Bardwell | 2407 | 65 | 30 |
 | HGLRC FD | 2408 | 70 | 25 |
 | T-Motor F80 | 2408 | 75 | 45 |
 | T-Motor F90 | 2806.5 | 70 | 60 |
 | Emax Eco II | 2807 | 75 | 95 |
-| Flywoo | 2207.5 1860kv | 40 | 20 |
-| FlashHobby Arthur | 2207.5 1900kv | 60 | 30 |
-| T-motor BMS | 2306.5 2000kv | 60 | 29 |
 
-\* Credit to Ryan Harrel (MiniQuadBenchTest) and Ethan Bayer (MicroMotorTest) for the thrust curve data from which these values were derived.
+\* Credit to Ryan Harrel (MiniQuadBenchTest), Ethan Bayer (MicroMotorTest) for the thrust curve data from which these values were derived. Thanks to EmuTestBandits for value recommendations.
