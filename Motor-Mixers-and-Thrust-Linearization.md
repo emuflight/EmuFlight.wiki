@@ -46,7 +46,8 @@ Default value: OFF
 
 For more information, please see all notes, graphs and discussions in the Pull Request: https://github.com/emuflight/EmuFlight/pull/398
 
-Suggested starting values for Thrust Linearization:
+Suggested starting values for Thrust Linearization: _\*When over-propping, lower these values some points. When under-propping, raise these values some points. Tune values as needed._
+
 | Make/Model  | Size  | TL Low  | TL High |
 |---|---|:---:|:---:|
 | NewBeeDrone Brushed Gold | 19700kv | 70 | 45 |
