@@ -23,6 +23,7 @@
  - [SPA](SPA)
  - [TPA](TPA)
  - [WitchCraft](WitchCraft)
+ - [ABG](Alpha-Beta-Gamma-filter)
 
 # Filters
  - [LowPassFilters (LPF)](LowPassFilters)
