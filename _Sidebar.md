@@ -9,7 +9,7 @@
 
 # Features
 
- - [Angle/Horizon and NFE-Racer Modes](Angle-and-NFE-Racer-modes)
+ - [Angle, NFE, DAS](Angle-and-NFE-Racer-modes)
  - [CRSF LQ](CRSF-LQ)
  - [DShot 2400/4800](DShot)
  - [EmuBoost / DBoost](Emu-Boost)
