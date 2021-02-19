@@ -31,7 +31,7 @@ set angle_expo = 10
 ### NFE on switch
 0.3.3 Adds NFE on an aux-mode switch rather than profile option.
 
-### Mix Roll and Yaw
+### Mix Roll and Yaw (a.k.a. DAS)
 0.3.3 Adds the ability to mix roll and yaw -- a.k.a "Dual Axis Steering".  Mix roll stick into yaw, or yaw stick into roll. This is something usually done on the radio, but our slightly different method vs the radio method seems to have benefit especially for crash recovery. It is really good for top angle whoop racing pilots.
 
 Independent but useful, also adds "roll pitch magnitude expo" which adds an expo to your roll and pitch when the magnitude of pitch and roll are greater than 1.0f. Then it applies extra expo to these sticks and reduces the max value of both pitch and roll. 
