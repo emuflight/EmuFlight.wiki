@@ -10,8 +10,8 @@ build:
 ```
 cd EmuFlight
 
-#on occasion when arm_sdk changes:
-make arm_sdk_install --always-make
+#on occasion when arm_sdk changes: (sometimes the servers which host arm_sdk corrupt the download, so repeat until success)
+make arm_sdk_install --always-make --trace    
 
 #build targets (single, list, or all):
 make HELIOSPRING FOXEERF405 MATEKF722
