@@ -83,6 +83,7 @@ Suggested starting values for Thrust Linearization: _\*When over-propping, lower
 | FlashHobby Arthur | 2207.5 1900kv | 60 | 30 |
 | Pyrodrone Hyperlite | 2208.5 | 55 | 25 |
 | AmaxInno | 2305 | 63 | 25 |
+| NewBeeDrone | 2306 | 60 | 25 |
 | LeDrib | 2306 | 65 | 15 |
 | AmaxInno | 2306 | 65 | 40 |
 | iFlight Xing | 2306 | 75 | 30 |
