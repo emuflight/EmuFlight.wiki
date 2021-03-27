@@ -4,6 +4,12 @@
 * EmuFlight stock defaults are fair for a 5" standard-frame quadcopter, but generally over-filter.
 * The goal of filter tuning is to have a quad-specific tune that is neither over-filtered nor under-filtered.
 
+### Should I use 1 or 2 dTerm LPF's?
+* Depends on your quad's physical characteristics or if you use [Matrix](https://github.com/emuflight/EmuFlight/wiki/Matrix) Filter.
+* The default Matrix ON and two dTerm filters is generally over-filtered.
+* Matrix ON and one _tuned_ dTerm LPF is good.
+* Matrix OFF and two _tuned_ dTerm filters is good.
+
 ### Should I use a PT1 or BIQUAD?
 * Some quadcopters seem to be happier with a PT1 while other quadcopters seem to prefer a BiQuad.
 * Gyro and dTerm LPF type can be set independently. 
@@ -14,9 +20,6 @@
 * BiQuad filters more thoroughly and therefore may have more latency.
 * BiQuad over-filtering could be a problem though and having to much of a good thing isn't necessarily good for flying.
 * dTerm BiQuad may be more tolerant of high dTerm values and propeller damage.
-
-### Should I use 1 or 2 dTerm LPF's?
-* Depends on your quad's physical characteristics or if you use [Matrix](https://github.com/emuflight/EmuFlight/wiki/Matrix) Filter.
 
 ### Notable Filtering resources:
  - https://oscarliang.com/betaflight-filtering/
