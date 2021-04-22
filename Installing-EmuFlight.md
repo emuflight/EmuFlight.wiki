@@ -18,6 +18,10 @@ Pre-Release firmware may be found by enabling `Show unstable releases` and selec
 
 ## Helio-Spring/Strix-F10/Mode2-Flux
 
+2021 edit: New IMUF Flasher is here: https://github.com/emuflight/Nemesis/releases/tag/imuf-flasher-0.1.0
+
+Old method as follows:
+
 A extra few steps are needed in the case of the Helio Spring and Strix F10 boards after flashing the firmware in the steps above.
 
 1. Download The [IMU-F Updater Tool](https://github.com/emuflight/imu-f/releases/download/209/HELIO-IMU-F-Updater.zip) and extract the contents of the zip file to your computer.
