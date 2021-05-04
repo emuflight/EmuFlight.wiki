@@ -3,7 +3,7 @@
 # Getting Started
 
  - [Installation](Installing-EmuFlight)
- - [What makes EmuFlight different?](What-makes-EmuFlight-different%3F)
+ - [What is EmuFlight?](What-is-EmuFlight%3F)
  - [Why use EmuFlight?](Why-use-EmuFlight%3F)
  - [Helio Filtering](Helio-Filtering)
 
