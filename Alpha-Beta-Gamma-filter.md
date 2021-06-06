@@ -1,4 +1,4 @@
-ABG (αβγ) - https://www.kalmanfilter.net/alphabeta.html
+## ABG (αβγ) - https://www.kalmanfilter.net/alphabeta.html
 
 0.4.0+ adds Alpha-Beta-Gamma filter on dTerm or Gyro. Default is off.
 
@@ -12,3 +12,4 @@ on Gyro:
 * `gyro_abg_boost` (OSD: GYRO ABG BOOST) Range 0-2000, default 275
 * `gyro_abg_half_life` (OSD: GYRO ABG HL) Range 0-10000, default 50
 
+AB (αβ) filter reading is very helpful as well: https://en.wikipedia.org/wiki/Alpha_beta_filter
