@@ -20,6 +20,7 @@
  - [Motor Mixers / Thrust Linearization](Motor-Mixers-and-Thrust-Linearization)
  - [RC Smoothing](RC-Smoothing)
  - [Smart dTerm Smoothing](smart-dTerm-smoothing)
+ - [Smith Predictor](Smith-Predictor)
  - [SPA](SPA)
  - [TPA](TPA)
  - [WitchCraft](WitchCraft)
