@@ -6,7 +6,7 @@ sudo apt install git build-essential
 git clone https://github.com/emuflight/EmuFlight.git
 ```
 
-build:
+Build:
 ```
 cd EmuFlight
 
@@ -15,8 +15,18 @@ make arm_sdk_install --always-make --trace
 
 #build targets (single, list, or all):
 make HELIOSPRING FOXEERF405 MATEKF722
-
-# make all --keep-going
 ```
 
-Note: this works with `git checkout [branch or commit]` also.
+Optional:
+```
+make all --keep-going
+```
+
+`.hex` files will be under `./obj`. you may delete `./obj/*.bin`.
+
+Note: This works with `git checkout [branch or commit]` also.
+
+
+***
+
+@nerdCopter Tip: i like building with `make TARGETNAME --always-make` to make sure dependencies are rebuilt.
