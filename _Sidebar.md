@@ -10,6 +10,7 @@
 # Features
 
  - [Angle, NFE, DAS](Angle-and-NFE-Racer-modes)
+ - [Axis-Lock](Axis-Lock)
  - [CRSF LQ](CRSF-LQ)
  - [DShot 2400/4800](DShot)
  - [EmuBoost / DBoost](Emu-Boost)
