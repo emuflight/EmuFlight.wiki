@@ -1,5 +1,6 @@
 ## Smith predictor on Gyro
-* 0.4.0+
+
+### 0.4.0+
 * https://en.wikipedia.org/wiki/Smith_predictor
 * https://www.controleng.com/articles/overcoming-process-deadtime-with-a-smith-predictor/
 
