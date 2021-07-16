@@ -1,6 +1,8 @@
 ## ABG (αβγ) - https://www.kalmanfilter.net/alphabeta.html
 
-0.4.0+ adds Alpha-Beta-Gamma filter on dTerm or Gyro. Default is off.
+### 0.4.0+
+* Adds Alpha-Beta-Gamma filter on dTerm or Gyro. Default is off.
+* Used to gain cleaner or more fine-tuned filtering.
 
 on dTerm:
 * `dterm_abg_alpha` (OSD: DTERM ABG ALPHA) Range 0-1000, default 0 (ABG dTerm off)
