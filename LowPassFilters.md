@@ -4,6 +4,8 @@
 * EmuFlight stock defaults are fair for a 5" standard-frame quadcopter, but generally over-filter.
 * The goal of filter tuning is to have a quad-specific tune that is neither over-filtered nor under-filtered.
 
+### Please note that 0.4.0+ adds PT2, PT3 and PT4. Some of these recommendations may not apply in the same manner.
+
 ### Should I use 1 or 2 dTerm LPF's?
 * Depends on your quad's physical characteristics or if you use [Matrix](https://github.com/emuflight/EmuFlight/wiki/Matrix) Filter.
 * The default Matrix ON and two dTerm filters is generally over-filtered.
@@ -36,3 +38,8 @@ Although not precise, this image represents the basic idea of LPF tuning:
 This example shows motor dTerm motor noise at a very low Hz. A fair dTerm LPF cutoff could be 85hz. Possibly, any value 70-90 may work.  90 may offer best control and prop-wash handling at the cost of a little heat. If propellers get bent, then motors could potentially get too warm.  Lower of 70 may offer heat protection, but at the cost of poor prop-wash handling.  Tuning is always a cost/benefit analysis.  Here this low Hz is not typical, but only used as an example:
 
 ![Low Hz Motor Noise Example](https://github.com/emuflight/EmuFlight/wiki/images/lowHz_motor_example.png)
+
+
+
+***
+_**@JulioCesarMatias tip**_: A first-order filter, for example, reduces the signal amplitude by half. A second-order filter attenuates high frequencies more steeply. Third- and higher-order filters are defined similarly.
