@@ -3,7 +3,7 @@
 ### 0.4.0+
 The new mixers and linearizations are independent functions but may be used together to provide a preferred fly-style. Code and ideas from Tyler Corleone and QuickFlash.
 
-### Motor Output Mixer - New options for the controller's output.  New smooth variants change how the axes are mixed with throttle.
+### Motor Output Mixer - Options for the controller's motor output.  New smooth variants change how the axes are mixed with throttle.
 - `LEGACY` is the mixer we have always had. (Note: for 100% legacy-mode, `linear_throttle` should be `OFF` and `linear_thrust_high_output` should be `0`; However, pilots are welcome to use both Thrust-Linearization and Throttle-Linearization.)
 - `SMOOTH` is a simple variant that applies smoother transitions to avoid mixer-output clipping.
 - `2PASS` is a SMOOTH variant that mixes yaw and roll/pitch separately in order to try to guarantee thrust linearity for roll and pitch and motor output linearity (almost RPM linearity) for yaw.
