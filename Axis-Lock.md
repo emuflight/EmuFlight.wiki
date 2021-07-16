@@ -2,6 +2,7 @@
 
 ```
 # get axis_lock
+
 axis_lock_multiplier = 0
 profile 0
 Allowed range: 0 - 10
