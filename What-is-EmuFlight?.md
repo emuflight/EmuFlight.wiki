@@ -70,5 +70,18 @@ Moving forward EmuFlight has decided to rebase the code and take what was learne
 * Added CRSF style `SCALE` for 170-300, and `SIMPLE` for 0-100 (a.k.a `100 for Days`)
 * Backports of many enhancements, please check release notes.
 
-**0.4.0+** (not yet released)
-* Optional features: New Motor Mixer, Thrust Linearization and Throttle Linearization.
+**0.4.0+**
+* [Motor Output Mixer](https://github.com/emuflight/EmuFlight/wiki/Motor-Mixers-and-Thrust-Linearization#motor-mixers-and--thrust-linearization) - Options to change how the axes are mixed with throttle for motor output.
+* [Thrust Linearization](https://github.com/emuflight/EmuFlight/wiki/Motor-Mixers-and-Thrust-Linearization#thrust-linearization---compensation-for-inherent-non-linearity-of-thrust-and-rpm-of-motor-output) - Compensation for inherent non-linearity of thrust and rpm of motor output
+* [Axis-Lock](https://github.com/emuflight/EmuFlight/wiki/Axis-Lock) - Significantly reduces pidsum for opposing axes
+* EmuGravity - Simple implementation of anti-gravity to boost the error when changing throttle.
+* [ABG Filters](https://github.com/emuflight/EmuFlight/wiki/Alpha-Beta-Gamma-filter) - Alpha Beta Gamma filtering on Gyro or dTerm to gain cleaner or more fine-tuned filtering.
+* [Smith Predictor](https://github.com/emuflight/EmuFlight/wiki/Smith-Predictor) on gyro
+* Angle mode 2.0
+* KISS and Actual Rates
+* Updated Kalman Filter
+* dTerm LPF2 type separate from dTerm LPF1 type.
+* PT(n) on Gyro and dTerm
+* PT(n) on RC-Smoothing
+* Helio-only: PT(n) on IMUF. Requires IMUF256
+
