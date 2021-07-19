@@ -19,3 +19,5 @@ Allowed range: 1 - 10000
 ```
 
 The enabled toggle is the only item in the EmuConfigurator.  Defaults are good for most aircraft.
+
+***@Paweł Spychalski Tip***:  Smith predictor amplifies a bad/noisy gyro.  Disable Smith-predictor on such quads. (Paraphrased)
