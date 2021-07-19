@@ -1,11 +1,11 @@
 ## ABG (αβγ) - https://www.kalmanfilter.net/alphabeta.html
 
 ### 0.4.0+
-* Adds Alpha-Beta-Gamma filter on dTerm or Gyro. Default is off.
+* Adds Alpha-Beta-Gamma filter on dTerm or Gyro. Default is OFF.
 * Used to gain cleaner or more fine-tuned filtering.
 * One can achieve a great tune without ABG.  ABG is not a requirement.
-* Sweet Spot seems to be 300 - 600 range for ABG alphas.
-* As ABG is enabled, P's and D's will likely need decreasing.
+* Sweet-Spot seems to be 300 - 600 range for ABG alpha.
+* As ABG is enabled, P's and D's may likely need decreasing.
 * As ABG is enabled, LPF values can likely be raised.
 
 on dTerm:
