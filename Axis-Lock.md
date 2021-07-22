@@ -1,5 +1,6 @@
-### 0.4.0+ 
-
+### 0.4.0+
+* Axis-Lock significantly reduces pidsum for opposing axes giving importance to the current stick input and making the quad feel more locked-in.
+ 
 ```
 # get axis_lock
 
@@ -13,3 +14,7 @@ Allowed range: 1 - 50
 ```
 
 Axis-Lock feature is off when axis_lock_multiplier is zero.
+
+***
+
+Axis-Lock idea help from @Mainbrain
