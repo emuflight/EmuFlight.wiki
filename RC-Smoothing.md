@@ -25,7 +25,8 @@ set rc_smoothing_derivative_type = PT1
 Under 19mS gets rough. That's with [FrSky SBUS] D8. I think D16 same, not sure.
 
 
-***
+***@Mainbrain Tip:*** in CLI, with TX & RX powered on, type ` rc_smoothing_info` to view  rx-framerate.
+
 
 Many online resources also recommend disabling the ADC Filter in OpenTX
 * ![Disable ADC Filter](https://github.com/emuflight/EmuFlight/wiki/images/disable-ADC.png)
