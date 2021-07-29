@@ -1,4 +1,4 @@
-### Angle-Mode and NFE-Racer Mode
+### Angle-Mode and NFE-Racer Mode (including DAS and Horizon-mode)
 
 ONLY IN 0.3.0 AND LATER
 
@@ -38,7 +38,7 @@ Independent but useful, also adds "roll pitch magnitude expo" which adds an expo
 
 \* full-release 0.3.3 fixes the naming scheme since there has been feedback and confusion on the pre-release.
 
-release 0.3.3:
+0.3.3+:
 ```
 # get das
 das_yaw_with_roll_input = 0
@@ -49,21 +49,38 @@ das_roll_with_yaw_input = 0
 rateprofile 0
 Allowed range: 0 - 100
 ```
-
-pre-release 0.3.3:
-```
-add_roll_in_yaw = 0
-rateprofile 0
-Allowed range: 0 - 100
-
-add_yaw_in_roll = 0
-rateprofile 0
-Allowed range: 0 - 100
-```
-
-both:
 ```
 roll_pitch_mag_expo = 0
 rateprofile 0
 Allowed range: 0 - 250
+```
+
+### Horizon-mode 0.4.0+
+* Works differently than traditional horizon.
+* Possible to remain inverted until stick-input rotates to a certain degree.
+* defaults:
+```
+# get horiz
+horizon_transition = 5
+profile 0
+Allowed range: 0 - 200
+
+horizon_tilt_effect = 90
+profile 0
+Allowed range: 0 - 180
+
+horizon_strength = 65
+profile 0
+Allowed range: 0 - 200
+```
+
+### Horizon debug 0.4.0+
+* `set debug_mode = HORIZON`
+* debug traces, in order are: degrees inverted, inclination, horiz-level strength
+```
+    if (axis == FD_ROLL) {
+        DEBUG_SET(DEBUG_HORIZON, 0, lrintf(howUpsideDown() * 1000));
+        DEBUG_SET(DEBUG_HORIZON, 1, lrintf(currentInclination * 10));
+        DEBUG_SET(DEBUG_HORIZON, 2, lrintf(horizonLevelStrength * 1000));
+    }
 ```
