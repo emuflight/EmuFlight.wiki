@@ -20,8 +20,21 @@ W is the amount of gyro readings which the IMUF filter looks at to determine its
 ***@Skylion Tip:*** W seems to have more of a correlation to the size of your craft and the style of your flying than anything. So for example if your tuning a tiny whoop/toothpick/micro2"-3" your W will feel good anywhere between 16-48, 4"-6" can be happy anywhere between 16-64, 7"+ tend to be happy from 64-256, X-Class will like 300+, the bigger the props the higher the W. Also if you're racing you will probably prefer a lower W than if your freestyling. Also I've found that W likes to be set to a multiple of 8 but I highly suggest going back and forth and choosing the W setting that flies best for you.
 
 
+### Debug Mode 0.4.0+
+* Roll only
+* `set debug_mode = DEBUG_KALMAN`
+* Traces, in order, are: preFilterd, postFiltered, covariance, gain
+```
+    if (axis == FD_ROLL) {
+        DEBUG_SET(DEBUG_KALMAN, 0, preFiltered); // prefiltered
+        DEBUG_SET(DEBUG_KALMAN, 1, input); // postfiltered
+        DEBUG_SET(DEBUG_KALMAN, 2, kalmanFilterStateRate[axis].r * 1000.0f); // covariance
+        DEBUG_SET(DEBUG_KALMAN, 3, kalmanFilterStateRate[axis].k * 1000.0f); // gain
+    }
+```
 
-## Tuning Flowchart
+
+## Tuning Flowchart (possibly stale)
 Use the following Flowchart for basic PID tuning.  Start by disabling Dynamic-Filter, TPA, Anti-Gravity, SPA, EmuBoost, Sharpness & for older versions, FeedForward while achieving a good tune.  Then re-enable or modify features as needed for further fine-tuning.
 
 ![Tuning](https://github.com/emuflight/EmuFlight/wiki/images/EmuFlight-Tuning.jpg)
