@@ -22,7 +22,7 @@ W is the amount of gyro readings which the IMUF filter looks at to determine its
 
 ### Debug Mode 0.4.0+
 * Roll only
-* `set debug_mode = DEBUG_KALMAN`
+* `set debug_mode = KALMAN`
 * Traces, in order, are: preFilterd, postFiltered, covariance, gain
 ```
     if (axis == FD_ROLL) {
