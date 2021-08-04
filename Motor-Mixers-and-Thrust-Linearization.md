@@ -15,7 +15,7 @@ The new mixers and linearizations are independent functions but may be used toge
 
 mixer_impl = 2PASS
 Allowed values: LEGACY, SMOOTH, 2PASS
-Default value: LEGACY
+Default value: 2PASS
 
 mixer_laziness = ON
 Allowed values: OFF, ON
