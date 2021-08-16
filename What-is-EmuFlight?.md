@@ -24,7 +24,7 @@ Moving forward EmuFlight has decided to rebase the code and take what was learne
 * TPA can be a boosting factor now. Especially useful in conjunction with the iTerm
 * AKK VTX hack on each build (no longer the need to download a special branch for this!)
 
-**New in the 0.2.0-RC1 Milestone**
+**0.2.0-RC1+**
 * Dropped F3 support
 * Community provided preset-tunes in the Configurator
 * Fixes to the IMUF filter for non-Helio FC
@@ -42,7 +42,7 @@ Moving forward EmuFlight has decided to rebase the code and take what was learne
 * Dynamic Gyro LPF and Dynamic dTerm LPF (still experimental)
 * EmuBoost split into Pitch/Roll and Yaw (tune EmuBoost separately for yaw)
 
-**New in 0.3.X** (and some 0.2.XX dev versions)
+**0.3.1+**
 * [Smart_dTerm_Smoothing](https://github.com/emuflight/EmuFlight/wiki/smart-dTerm-smoothing) (Decreases d near small d values. The higher you run smart_dterm_smoothing the more it will attenuate low dTerm values and it will also start attenuating larger dterm values. It smooths dterm by comparing the average of the last two dTerm readings and shrinks dTerm more near small values. `50`=5% as seen in blackbox logs. Because of how this works it can essentially be used as a form of Dmin, removing the annoyance of dterm noise when the quad is hovering while still giving you access to the full dTerm effect to help during quick movements or propwash.)
 * [WitchCraft](https://github.com/emuflight/EmuFlight/wiki/WitchCraft) (Smooths dTerm over time; it may help remove bobble when D acts before P. It averages the last _`x`_ samples of DTerm.)
 * Full PID controller for [Angle and NFE-Racer modes](https://github.com/emuflight/EmuFlight/wiki/Angle-and-NFE-Racer-modes) very similar to the angle controller in silverware (Previously P-only) (Now, technically P&D, no I)
