@@ -84,6 +84,6 @@ Moving forward EmuFlight has decided to rebase the code and take what was learne
 * PT(n) on Gyro and dTerm
 * PT(n) on RC-Smoothing
 * Helio-only: PT(n) on IMUF. Requires IMUF256
-* Upgraded Dynamic_Filter (Gyro)
-  - includes Dynamic D=-Term Notch
+* Upgraded Dynamic_Filter Gyro Notches
+* Dynamic D-Term Notches
 * GPS Plus Code
