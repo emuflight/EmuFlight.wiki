@@ -42,4 +42,4 @@ This example shows motor dTerm motor noise at a very low Hz. A fair dTerm LPF cu
 
 
 ***
-_**@JulioCesarMatias tip**_: A first-order filter, for example, reduces the signal amplitude by half. A second-order filter attenuates high frequencies more steeply. Third- and higher-order filters are defined similarly.
+_**@JulioCesarMatias tip**_: All lowpass filters, for example, reduces the signal power by half at the cutoff. A second-order filter attenuates high frequencies more steeply than a first. Third- and higher-order filters are defined similarly.
