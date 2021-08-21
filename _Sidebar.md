@@ -13,6 +13,7 @@
  - [Axis-Lock](Axis-Lock)
  - [CRSF LQ](CRSF-LQ)
  - [DShot 2400/4800](DShot)
+ - [Direct Yaw Feed Forward](Direct-Yaw-Feed-Forward)
  - [EmuBoost / DBoost](Emu-Boost)
  - [Feathered PIDs](Feathered-PIDs)
  - [i-Decay](i_decay)
@@ -21,17 +22,18 @@
  - [Motor Mixers / Thrust Linearization](Motor-Mixers-and-Thrust-Linearization)
  - [RC Smoothing](RC-Smoothing)
  - [Smart dTerm Smoothing](smart-dTerm-smoothing)
- - [Smith Predictor](Smith-Predictor)
  - [SPA](SPA)
  - [TPA](TPA)
  - [WitchCraft](WitchCraft)
- - [ABG](Alpha-Beta-Gamma-filter)
+
 
 # Filters
+ - [ABG](Alpha-Beta-Gamma-filter)
  - [LowPassFilters (LPF)](LowPassFilters)
  - [Q & W](IMUF)
  - [Sharpness](Sharpness)
- - [Matrix](Matrix)
+ - [Smith Predictor](Smith-Predictor)
+ - [Dynamic Filters](Matrix)
 
 # EmuFlight Community Presets
  - [Presets](Presets)
