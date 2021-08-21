@@ -33,7 +33,7 @@
  - [Q & W](IMUF)
  - [Sharpness](Sharpness)
  - [Smith Predictor](Smith-Predictor)
- - [Dynamic Filters](Matrix)
+ - [Dynamic Filters](Dynamic-Filters)
 
 # EmuFlight Community Presets
  - [Presets](Presets)
