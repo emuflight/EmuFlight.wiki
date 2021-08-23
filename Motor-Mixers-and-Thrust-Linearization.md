@@ -98,6 +98,6 @@ Suggested starting values for Thrust Linearization: _\*When over-propping, lower
 | T-Motor F90 | 2806.5 | 70 | 60 |
 | Emax Eco II | 2807 | 75 | 95 |
 
-\* Credit to Ryan Harrel (MiniQuadBenchTest), Ethan Bayer (MicroMotorTest) for the thrust curve data from which these values were derived. Thanks to DrSchnickistein and EmuTestBandits for value recommendations.
+\* Credit to Ryan Harrel ([MiniQuad Bench Test](https://www.miniquadtestbench.com/motor-explorer.html)), Ethan Bayer ([Micro Motor Test Lab](https://www.facebook.com/groups/MicroMotorTestLab/)) for the thrust curve data from which these values were derived. Thanks to DrSchnickistein and EmuTestBandits for value recommendations.
 
 @nerdCopter Tip: Recommend LEGACY or SMOOTH for cinematic aircraft.  Recommend LEGACY or 2PASS+Laziness for racing and freestyle.  Recommend tuned Thrust-Linearization (Use the table for deducing good values and tune as needed).  Throttle-Linearization will depend on the aircraft and pilot preference as the throttle hover-point may be reduced too much on some craft.
