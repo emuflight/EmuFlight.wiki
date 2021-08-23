@@ -35,9 +35,6 @@
  - [Smith Predictor](Smith-Predictor)
  - [Dynamic Filters](Dynamic-Filters)
 
-# EmuFlight Community Presets
- - [Presets](Presets)
-
 # FAQ and Issues
  - [Are you Helio/ButterFlight?](Are-you-Helio-or-ButterFlight%3F)
  - [32k Gyro and PID Loops](32k)
