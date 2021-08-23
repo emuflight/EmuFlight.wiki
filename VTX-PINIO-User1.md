@@ -5,7 +5,7 @@
 Please see https://github.com/betaflight/betaflight/wiki/Pinio-and-PinioBox
 
 ***Warning***
-* `resource PINIO 1 <pin>` must be preformed FIRST, or the FC will lock-up.
+* `resource PINIO 1 <pin>` must be performed FIRST, or the FC will lock-up.
 * e.g. :
 ```
 resource SERIAL_TX 1 NONE
