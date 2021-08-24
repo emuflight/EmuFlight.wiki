@@ -7,7 +7,7 @@
 ### Please note that 0.4.0+ adds PT2, PT3 and PT4. Some of these recommendations may not apply in the same manner.
 
 ### Should I use 1 or 2 dTerm LPF's?
-* Depends on your quad's physical characteristics or if you use [Matrix](https://github.com/emuflight/EmuFlight/wiki/Matrix) Filter.
+* Depends on your quad's physical characteristics or if you use [Dynamic_Filter](https://github.com/emuflight/EmuFlight/wiki/Dynamic-Filters.md) Filter.
 * The default Matrix ON and two dTerm filters is generally over-filtered.
 * Matrix ON and one _tuned_ dTerm LPF is good.
 * Matrix OFF and two _tuned_ dTerm filters is good.
