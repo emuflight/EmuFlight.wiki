@@ -49,7 +49,10 @@ Default value: OFF
 
 For more information, please see all notes, graphs and discussions in the Pull Request: https://github.com/emuflight/EmuFlight/pull/398
 
-Suggested starting values for Thrust Linearization: _\*When over-propping, lower these values some points. When under-propping, raise these values some points. Such will affect `linear_thrust_low_output` more.  Tune values as needed based on P-Term overshoot or undershoot._
+### Suggested starting values for Thrust Linearization: 
+* When over-propping, lower these values some points. 
+* When under-propping, raise these values some points. 
+* Such will affect `linear_thrust_low_output` more.  Tune values as needed based on P-Term overshoot or undershoot.
 
 | Make/Model  | Size  | TL Low  | TL High |
 |---|---|:---:|:---:|
