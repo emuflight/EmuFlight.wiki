@@ -35,6 +35,12 @@ Although not precise, this image represents the basic idea of LPF tuning:
 
 ***
 
+This example, you can see clearly how the PT1 filter cleaned the noise. Although in this situation, 65Hz is too low for good performance.
+
+![PT1 applied too low](https://github.com/emuflight/EmuFlight/wiki/images/too-low-but-see-it.png)
+
+***
+
 This example shows motor dTerm motor noise at a very low Hz. A fair dTerm LPF cutoff could be 85hz. Possibly, any value 70-90 may work.  90 may offer best control and prop-wash handling at the cost of a little heat. If propellers get bent, then motors could potentially get too warm.  Lower of 70 may offer heat protection, but at the cost of poor prop-wash handling.  Tuning is always a cost/benefit analysis.  Here this low Hz is not typical, but only used as an example:
 
 ![Low Hz Motor Noise Example](https://github.com/emuflight/EmuFlight/wiki/images/lowHz_motor_example.png)
