@@ -106,17 +106,17 @@ Or VTX TR (IRC Tramp).
 
 You can change the Band, Channel, Power output level in the menu.
 
-Smart AudioIRC
+Smart Audio
 
 ![OSD Menu](images/vtx/image4.jpg)
 
-Tramp
+IRC Tramp
 
 ![OSD Menu](images/vtx/image6.jpg) 
 
 Configuration changes are committed to the VTX only after the confirmation SET > YES.
 
-Smart AudioIRC / Tramp
+Smart Audio / IRC Tramp
 
 ![OSD Menu](images/vtx/image11.jpg)
 ![OSD Menu](images/vtx/image9.jpg)
