@@ -32,7 +32,8 @@ Allowed range: 1 – 8
 vtx_power = 
 Allowed range: 0 – 4
 
-vtx_low_power_disarm = ON|OFF   #Sets the lowest power level while disarmed
+vtx_low_power_disarm =
+Allowed range: ON|OFF   #Sets the lowest power level while disarmed
 
 vtx_freq = 
 Allowed range: 0 – 5999
@@ -86,32 +87,42 @@ Note: this setting does not affect the power output in the case of the disarm af
 
 ## EmuFlight OSD
 VTX settings can be controlled from EmuFlight OSD. To enter the Menu (Mode2), move the **Throttle to Middle**, **Yaw to the Left** and push the **Pitch stick Up**, while the quadcopter is disarmed.
+
 ![OSD Entry](images/vtx/OSD-entry.png)
+
 ![Mode2 OSD Entry](images/vtx/image12.jpg)
  
 Select Features menu.
+
 ![OSD Menu](images/vtx/image2.jpg)
 
 Then VTX SA (Smart Audio).
+
 ![OSD Menu](images/vtx/image13.jpg)
 
 Or VTX TR (IRC Tramp).
+
 ![OSD Menu](images/vtx/image8.jpg)
 
 You can change the Band, Channel, Power output level in the menu.
 
 Smart AudioIRC
+
 ![OSD Menu](images/vtx/image4.jpg)
 
 Tramp
+
 ![OSD Menu](images/vtx/image6.jpg) 
 
 Configuration changes are committed to the VTX only after the confirmation SET > YES.
+
 Smart AudioIRC / Tramp
+
 ![OSD Menu](images/vtx/image11.jpg)
 ![OSD Menu](images/vtx/image9.jpg)
  
 SAVE & EXIT. (Note: Sometimes it is necessary to unplug/replug battery for changes to take effect.)
+
 ![OSD Menu](images/vtx/image7.jpg)
 
 Special thanks to [Montis at MultiRotorGuide.com]((http://www.multirotorguide.com/guide/guide-smartaudio-vtx-control-and-how-to-set-it-up/).
