@@ -40,6 +40,7 @@
  - [32k Gyro and PID Loops](32k)
  - [DJI compatibility](DJI)
  - [VTX PINIO User1 / Pit Mode](VTX-PINIO-User1)
+ - [VTX SmartAudio/Tramp](VTX-SmartAudio-and-Tramp)
  - [VTX power on switch](VTX-Power-on-switch)
  - [Beeper Problems](Beeper-Problems)
  - [OSD font/logo/crosshair Problems](OSD_font_logo)
