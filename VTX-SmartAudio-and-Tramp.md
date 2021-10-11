@@ -6,7 +6,7 @@ Ensure that your VTx has been connected to your flight controller with an approp
 
 Example of CLI Serial code from your Dump/Diff:
 ```
-serial 4 2048 115200 57600 0 115200
+serial 3 2048 115200 57600 0 115200
 ```
 
 On a clean build, you need to select the correct UART your VTx is connected to and proper Peripherals (TBS SmartAudio or IRC Tramp). In the example shown, the Smart Audio wire from the VTx has been attached to the TX pad of UART3. 
