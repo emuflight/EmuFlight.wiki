@@ -1,3 +1,5 @@
+### Sharpness has been _**removed**_ in 0.4.0+
+
 In essence, increasing `sharpness` makes the filter more dynamic which will lead to less filtering. It reduces over-filtering.
 
 More technically, `sharpness` effects how much of a dynamic multiplier gets added to the base filtering value. For example, considering IMUF/Gyro LPF's, at say 50hz it doesn't have to do as much to increase your filtering frequency as it does at 10hz. At 10hz it needs to boost that base filter a ton more to give you more snappy feels and better propwash handling. But that lower base helps by in a sense overfiltering when it isn't a problem and then filtering less when overfiltering would be a problem.
