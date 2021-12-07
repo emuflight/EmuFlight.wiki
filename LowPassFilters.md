@@ -23,6 +23,8 @@
 * BiQuad over-filtering could be a problem though and having to much of a good thing isn't necessarily good for flying.
 * dTerm BiQuad may be more tolerant of high dTerm values and propeller damage.
 
+_**@JulioCesarMatias tip**_: PT1 filter, for example, reduces the signal power by half at the cutoff. A second-order filter attenuates high frequencies more steeply than a first. Third- and higher-order filters are defined similarly.
+
 ### Notable Filtering resources:
  - https://oscarliang.com/betaflight-filtering/
  - https://github.com/betaflight/betaflight/wiki/Gyro-&-Dterm-filtering-recommendations
@@ -45,7 +47,25 @@ This example shows motor dTerm motor noise at a very low Hz. A fair dTerm LPF cu
 
 ![Low Hz Motor Noise Example](https://github.com/emuflight/EmuFlight/wiki/images/lowHz_motor_example.png)
 
-
-
 ***
-_**@JulioCesarMatias tip**_: PT1 filter, for example, reduces the signal power by half at the cutoff. A second-order filter attenuates high frequencies more steeply than a first. Third- and higher-order filters are defined similarly.
+
+### Further examples:
+
+Roll Gyro noise -- place LPF in vicinity of red arrow:
+
+![](https://github.com/emuflight/EmuFlight/wiki/images/example1-Roll-gyro-gLPF1-generalPlacementArrow.png)
+
+Roll D-Term noise -- place LPF1 in vicinity of red arrow:
+
+![](https://github.com/emuflight/EmuFlight/wiki/images/example1-Roll-dTermR-dLPF1-generalPlacementArrow.png)
+
+Pitch D-Term noise -- place LPF2 in vicinity of red arrow:
+
+![](https://github.com/emuflight/EmuFlight/wiki/images/example1-Pitch-dTerm-dLPF2-generalPlacementArrow.png)
+
+PID oscillation from too low or too delayed filters:
+
+![](https://github.com/emuflight/EmuFlight/wiki/images/example-oscilation-from-too-low-or-delayed-filters.png)
+
+_**@QuickFlash Tip:**_ If your pids oscillate in harmonics, then likely your pid balance is wrong or your filters are set too low and adding too much delay. You can see how it starts small and grows over time. That's feedback from the system. That's why those oscillations don't go away. It feeds itself.
+
