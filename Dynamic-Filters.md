@@ -27,8 +27,11 @@
   - `dterm_dyn_notch_enable` Range ON, OFF. Default OFF.
   - `dterm_dyn_notch_q` Range 1-1000, Default 400.
 
+### "Q" Example Graphic
+![example dynamic_filter Q](https://github.com/emuflight/EmuFlight/wiki/images/example_dyn-filter_Q.png) **Q** (`dynamic_gyro_notch_q`) is a width. (_note\*: graphical representation only, not necessarily actual size._)
+
 ### Dynamic Filter was formerly "Matrix"
-![Paweł Spychalski matrix Screenshot](images/Screenshot_Matrix.jpg)
+![Paweł Spychalski matrix Screenshot](https://github.com/emuflight/EmuFlight/wiki/images//Screenshot_Matrix.jpg)
 * Matrix Introduction, by Paweł: https://youtu.be/7s8ZeP135uI
 * How it Works, by Paweł: https://youtu.be/w0QsVIXYWCE
 
