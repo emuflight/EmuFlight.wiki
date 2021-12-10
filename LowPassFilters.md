@@ -25,6 +25,13 @@
 
 _**@JulioCesarMatias tip**_: PT1 filter, for example, reduces the signal power by half at the cutoff. A second-order filter attenuates high frequencies more steeply than a first. Third- and higher-order filters are defined similarly.
 
+
+### Per-Axis Tuning
+* Historically in most flightware, a single lowpass filter cutoff value applied to all axes (Roll, Pitch, Yaw).  However EmuFlight allows for per-axis tuning as each noise axis usually have differing noise profiles.  Per-Axis settings are accessible via expert-mode.
+![Per-Axis filtering](https://github.com/emuflight/EmuFlight/wiki/images/per-axis-filtering.png)
+
+
+
 ### Notable Filtering resources:
  - https://oscarliang.com/betaflight-filtering/
  - https://github.com/betaflight/betaflight/wiki/Gyro-&-Dterm-filtering-recommendations
