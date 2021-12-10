@@ -7,6 +7,7 @@
 * Sweet-Spot seems to be 300 - 600 range for ABG alpha.
 * As ABG is enabled, P's and D's may likely need decreasing.
 * As ABG is enabled, LPF values can likely be raised.
+* Testing shown that ABG plus dynamic_filter is a bit much filtering, and likely ABG is best used without dynamic_filter, but this is not a hard rule and proper-tuning could be achieved irregardless.
 
 ### How does it work?
 The ABG code creates a predictive filter that uses your velocity, acceleration and jerk to predict what the next gyro output will be. This creates a very low latency filter. 
@@ -28,3 +29,10 @@ The settings on Gyro:
 * `gyro_abg_half_life` (OSD: GYRO ABG HL) Range 0-10000, default 50
 
 AB (αβ) filter reading is very helpful as well: https://en.wikipedia.org/wiki/Alpha_beta_filter
+
+### ABG settings accessible via expert-mode
+![ABG expert-mode](https://github.com/emuflight/EmuFlight/wiki/images/ABG-expert-mode.png)
+
+***
+
+**_@nerdCopter tip_**: `dynamic_filter` disabled and dTerm ABG alpha 600-800 is good enough for me.
