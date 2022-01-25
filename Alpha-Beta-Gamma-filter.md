@@ -35,4 +35,4 @@ AB (αβ) filter reading is very helpful as well: https://en.wikipedia.org/wiki/
 
 ***
 
-**_@nerdCopter tip_**: `dynamic_filter` disabled and dTerm ABG alpha 600-800 is good enough for me.
+**_@nerdCopter tip_**: Overall, disabled `dynamic_filter`, tuned dLPF(s) and dTerm ABG alpha 600-800 is my preference.
