@@ -12,7 +12,7 @@
 * Dynamic_Filter ON and one _tuned_ dTerm LPF is good.
 * Dynamic_Filter OFF and two _tuned_ dTerm filters is good.
 
-### Should I use a PT1 or BIQUAD?
+### Should I use a PT1, BIQUAD, PT2, ... ?
 * Some quadcopters seem to be happier with a PT1 while other quadcopters seem to prefer a BiQuad.
 * Gyro and dTerm LPF type can be set independently. 
 * Generally the PT1 seems to produce less problems than the BiQuad, but in certain circumstances the BiQuad is better.
@@ -23,7 +23,7 @@
 * BiQuad over-filtering could be a problem though and having to much of a good thing isn't necessarily good for flying.
 * dTerm BiQuad may be more tolerant of high dTerm values and propeller damage.
 
-_**@JulioCesarMatias tip**_: PT1 filter, for example, reduces the signal power by half at the cutoff. A second-order filter attenuates high frequencies more steeply than a first. Third- and higher-order filters are defined similarly.
+_**@JulioCesarMatias tip**_: PT1 filter, for example, reduces the signal power by half at the cutoff. A second-order filter (PT2) attenuates high frequencies more steeply than a first. Third- and higher-order filters are defined similarly.
 
 
 ### Per-Axis Tuning
