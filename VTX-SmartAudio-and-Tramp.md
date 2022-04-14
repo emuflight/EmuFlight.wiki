@@ -1,6 +1,6 @@
 # Setting up the VTx in EmuFlight (No VTx Tables)
 
-Note: EmuFlight does not use VTx tables (just like BetaFlight before 4.1.0). Instead VTx settings are changed via Smart Audio/ IRC Tramp using CLI commands, OSD commands, or pushing buttons on your VTx. 
+_**Note**_: EmuFlight does not use VTx tables (just like BetaFlight before 4.1.0). Instead VTx settings are changed via Smart Audio/ IRC Tramp using CLI commands, OSD commands, or pushing buttons on your VTx. 
 
 Ensure that your VTx has been connected to your flight controller with an appropriate UART. If you are installing EmuFlight from a build that previously had BetaFlight installed, it is useful to save a copy of your dump/diff, or to take a screenshot of your BetaFlight ports tab before flashing EmuFlight. From your BetaFlight dump/diff, you can copy the serial information from the # serial section into the EmuFlight CLI and save. 
 
@@ -15,6 +15,8 @@ On a clean build, you need to select the correct UART your VTx is connected to a
 
 **Save and Reboot** and you are done setting up the Smart Audio or IRC Tramp. 
 (Note, not all VTx use TBS Smart Audio protocol, even though they say they are Smart Audio capable. In situations where everything is connected correctly and you still cannot get VTx settings to work, try switching to IRC Tramp in your Peripherals.)
+
+_**Note**_: **OpenVTx** transmitters utilize both Smart Audio and IRC Tramp protocol. Emuflight works best with OpenVTx transmitters when UART peripheral is set to **IRC Tramp**. Running an OpenVTx transmitter on Smart Audio protocol with Emuflight may cause the Vtx to be locked in Pit Mode. Switching to IRC Tramp protocol should allow full functionality of your OpenVTx transmitter.
 
 ## CLI Commands
 You can control the VTX settings using CLI commands. Type GET VTX or SET VTX in the CLI tab and you will see all the current VTX settings.
