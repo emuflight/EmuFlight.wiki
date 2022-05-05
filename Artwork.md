@@ -9,3 +9,4 @@ All artwork is original works by and courtesy of [\@kumokraft](https://www.youtu
 [![](./artwork/EMUFLIGHT-LOGO_-01_SolidBlue.png)](./artwork/EMUFLIGHT-LOGO_-01_SolidBlue.png)
 [![](./artwork/EMUFLIGHT-LOGO_-05SolidWhiteCircleLogoTransBack.png)](./artwork/EMUFLIGHT-LOGO_-05SolidWhiteCircleLogoTransBack.png)
 [![](./artwork/EMUFLIGHT-LOGO_-04_SolidBlueCircleLogoTransBack.png)](./artwork/EMUFLIGHT-LOGO_-04_SolidBlueCircleLogoTransBack.png)
+[![](./artwork/EMUFlightLogo-2022_Trans.png)](./artwork/EMUFlightLogo-2022_Trans.png)
