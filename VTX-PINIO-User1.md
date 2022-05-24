@@ -16,3 +16,5 @@ save
 set pinio_box = 40,41,42,43
 save
 ```
+
+https://youtu.be/gnJg6KAJSmo
