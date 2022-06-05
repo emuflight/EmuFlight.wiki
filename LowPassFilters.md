@@ -70,7 +70,7 @@ Pitch D-Term noise -- place LPF2 in vicinity of red arrow:
 
 ![](https://github.com/emuflight/EmuFlight/wiki/images/example1-Pitch-dTerm-dLPF2-generalPlacementArrow.png)
 
-PID oscillation from too low or too delayed filters:
+### PID oscillation from too low or too delayed filters:
 
 ![](https://github.com/emuflight/EmuFlight/wiki/images/example-oscilation-from-too-low-or-delayed-filters.png)
 
