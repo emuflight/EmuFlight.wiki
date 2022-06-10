@@ -79,7 +79,7 @@ _**@QuickFlash Tip:**_ If your pids oscillate in harmonics, then likely your pid
 
 ### Filter Tuning Tips:
 
-_**@QuickFlash Tip:**_ I just typically raise the Q on the dynamic notch and then just raise the filters cutoffs until I'm happy. Then sometimes I add some ABG stuff in there and that's about what I do with filters.
+_**@QuickFlash Tip:**_ [Starting from default filters] I just typically raise the Q on the dynamic notch and then just raise the filters cutoffs until I'm happy. Then sometimes I add some ABG stuff in there and that's about what I do with filters.
 
 _**@nerdCopter Tip:**_ Do not over-filter! My recommended options for 0.4:
 * A) dynamic_filter (gyro) plus 1 dterm-LPF static PT2  
