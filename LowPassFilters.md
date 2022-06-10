@@ -78,8 +78,10 @@ _**@QuickFlash Tip:**_ I just typically raise the Q on the dynamic notch and the
 
 _**@QuickFlash Tip:**_ If your pids oscillate in harmonics, then likely your pid balance is wrong or your filters are set too low and adding too much delay. You can see how it starts small and grows over time. That's feedback from the system. That's why those oscillations don't go away. It feeds itself.
 
-_**nerdCopter Tip:**_ Do not over-filter! Recommended options for 0.4:
+_**@nerdCopter Tip:**_ Do not over-filter! Recommended options for 0.4:
 * A) dynamic_filter (gyro) plus 1 dterm-LPF static PT2
 * B) dynamic_filter (gyro) plus 1 dterm-LPF static PT1 plus dynamic-D
 * C) no dynamic_filter (off) plus 2 static dterm-LPF (type of your choice by tuning)
-
+![](https://github.com/emuflight/EmuFlight/wiki/images/A.png)  
+![](https://github.com/emuflight/EmuFlight/wiki/images/B.png)  
+![](https://github.com/emuflight/EmuFlight/wiki/images/C.png)  
