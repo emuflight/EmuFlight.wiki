@@ -27,7 +27,7 @@ _**@JulioCesarMatias tip**_: PT1 filter, for example, reduces the signal power b
 
 
 ### Per-Axis Tuning
-* Historically in most flightware, a single lowpass filter cutoff value applied to all axes (Roll, Pitch, Yaw).  However EmuFlight allows for per-axis tuning as each noise axis usually have differing noise profiles.  Per-Axis settings are accessible via expert-mode.
+* Historically in most flightware, a single lowpass filter cutoff value applied to all axes (Roll, Pitch, Yaw).  However EmuFlight allows for per-axis tuning as each noise axis usually have differing noise profiles.  Per-Axis settings are accessible via expert-mode.  
 ![Per-Axis filtering](https://github.com/emuflight/EmuFlight/wiki/images/per-axis-filtering.png)
 
 
