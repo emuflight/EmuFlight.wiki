@@ -82,9 +82,10 @@ _**@QuickFlash Tip:**_ If your pids oscillate in harmonics, then likely your pid
 _**@QuickFlash Tip:**_ I just typically raise the Q on the dynamic notch and then just raise the filters cutoffs until I'm happy. Then sometimes I add some ABG stuff in there and that's about what I do with filters.
 
 _**@nerdCopter Tip:**_ Do not over-filter! My recommended options for 0.4:
-* A) dynamic_filter (gyro) plus 1 dterm-LPF static PT2
-* B) dynamic_filter (gyro) plus 1 dterm-LPF static PT1 plus dynamic-D
-* C) no dynamic_filter (off) plus 2 static dterm-LPF (type of your choice by tuning)
+* A) dynamic_filter (gyro) plus 1 dterm-LPF static PT2  
+* B) dynamic_filter (gyro) plus 1 dterm-LPF static PT1 plus dynamic-D  
+* C) no dynamic_filter (off) plus 2 static dterm-LPF (type of your choice by tuning)  
+
 ![](https://github.com/emuflight/EmuFlight/wiki/images/A.png)  
 ![](https://github.com/emuflight/EmuFlight/wiki/images/B.png)  
 ![](https://github.com/emuflight/EmuFlight/wiki/images/C.png)  
