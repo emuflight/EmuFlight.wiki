@@ -72,11 +72,14 @@ Pitch D-Term noise -- place LPF2 in vicinity of red arrow:
 
 ### PID oscillation from too low or too delayed filters:
 
-_**@QuickFlash Tip:**_ I just typically raise the Q on the dynamic notch and then just raise the filters cutoffs until I'm happy. Then sometimes I add some ABG stuff in there and that's about what I do with filters.
-
 ![](https://github.com/emuflight/EmuFlight/wiki/images/example-oscilation-from-too-low-or-delayed-filters.png)
 
 _**@QuickFlash Tip:**_ If your pids oscillate in harmonics, then likely your pid balance is wrong or your filters are set too low and adding too much delay. You can see how it starts small and grows over time. That's feedback from the system. That's why those oscillations don't go away. It feeds itself.
+
+
+### Filter Tuning Tips:
+
+_**@QuickFlash Tip:**_ I just typically raise the Q on the dynamic notch and then just raise the filters cutoffs until I'm happy. Then sometimes I add some ABG stuff in there and that's about what I do with filters.
 
 _**@nerdCopter Tip:**_ Do not over-filter! Recommended options for 0.4:
 * A) dynamic_filter (gyro) plus 1 dterm-LPF static PT2
