@@ -16,3 +16,5 @@ In EmuFlight the TPA works completely differently than in BetaFlight. TPA in Emu
 #### Example graphs of TPA application at throttle
 ![](https://github.com/emuflight/EmuFlight/blob/master/docs/Screenshots/EMUF-TPA.png)
 ![](/emuflight/EmuFlight/blob/master/docs/assets/images/Emu_TPA_2.png)
+
+**_@nerdCopter tip_**: The need for TPA can be skipped by enabling a non-Legacy motor-output mixer and enabling/tuning [Thrust-Linearization](https://github.com/emuflight/EmuFlight/wiki/Motor-Mixers-and-Thrust-Linearization#thrust-linearization---compensation-for-inherent-non-linearity-of-thrust-and-rpm-of-motor-output).
