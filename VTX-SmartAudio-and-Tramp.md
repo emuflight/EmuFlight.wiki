@@ -1,6 +1,6 @@
 # Setting up the VTx in EmuFlight (No VTx Tables)
 
-_**Note**_: EmuFlight does not use VTx tables (just like BetaFlight before 4.1.0). Instead VTx settings are changed via Smart Audio/ IRC Tramp using CLI commands, OSD commands, or pushing buttons on your VTx. 
+_**Note**_: EmuFlight does not use VTx tables (just like BetaFlight before 4.1.0). Instead VTx settings are changed via Smart Audio/ IRC Tramp using CLI commands, OSD commands, or pushing buttons on your VTx. VTx settings are identical to [Betaflight 3.3 settings](https://github.com/betaflight/betaflight/wiki/VTX-CLI-Settings).
 
 Ensure that your VTx has been connected to your flight controller with an appropriate UART. If you are installing EmuFlight from a build that previously had BetaFlight installed, it is useful to save a copy of your dump/diff, or to take a screenshot of your BetaFlight ports tab before flashing EmuFlight. From your BetaFlight dump/diff, you can copy the serial information from the # serial section into the EmuFlight CLI and save. 
 
