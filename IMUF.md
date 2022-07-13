@@ -11,7 +11,7 @@ Think of Q as “Trust”. The more you “trust” the gyro measurement, the le
 
 ***@nerdCopter tip:***  Clean gyros and clean builds tend to use higher Q's, but noisy builds or bad gyros tend to need lower Q values.  Helio/Strix can use higher Q's out of the box just due to it's excellent filtering capability. E.g 6000±/7000±.
 
-## Sharpness (0.3.X+)
+## Sharpness (0.3.X+) (removed from 0.4.0+)
 EmuFlight has also introduced Sharpness to reduce over-filtering.  Please see the [Sharpness](https://github.com/emuflight/EmuFlight/wiki/Sharpness) article as it has direct affect on Q.
 
 ## W
