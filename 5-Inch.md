@@ -1,5 +1,0 @@
-### Racer
-
-### Heavy Freestyle
-
-### Ultralight
