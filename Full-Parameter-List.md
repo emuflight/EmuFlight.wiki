@@ -1,6 +1,6 @@
-# Full Parameter List (Incomplete as of 2022; WIP)
+# Full Parameter List
 
-## List of all the cli parameters in EmuFlight 1.0.0 (still a work in progress)
+## List of all the cli parameters in EmuFlight 1.0.0 (Incomplete as of 2022; Work In Progress)
 
 | Parameter Name | Parameter Description | Min/Max/Table | Default | Units |
 |----------------|-----------------------|---------------|---------|-------|
