@@ -7,7 +7,7 @@
 
 ## News
 * New to EmuFlight and just want to get started? See the [Installation Section](https://github.com/emuflight/EmuFlight-Butter-Varient/wiki/Installing-EmuFlight).
-* Feature listing per firmware milestone are in the [What makes EmuFlight different?](https://github.com/emuflight/EmuFlight/wiki/What-makes-EmuFlight-different%3F) link.
+* Feature listing per firmware milestone are in the [What is EmuFlight?](https://github.com/emuflight/EmuFlight/wiki/What-is-EmuFlight%3F) link.
  
 ## In-Flux Defaults
 
