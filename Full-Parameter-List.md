@@ -5,7 +5,7 @@
 | Parameter Name | Parameter Description | Min/Max/Table | Default | Units |
 |---|---|---|---|---|
 | gyro_hardware_lpf | Filter that the gyro hardware produces. Normal is suggested. | NORMAL, EXPERIMENTAL | NORMAL | |
-| gyro_high_range | Increases the max DPS that your gyro can read. Only works for some gyros. (list those later) | ON, OFF | OFF |  |
+| gyro_high_range | Increases the max DPS that your gyro can read. Only works for some gyros.<br> (list those later) | ON, OFF | OFF |  |
 | gyro_lowpass_type | Filter order for the gyro lowpass filter. Higher orders have sharper cutoff. | PT1, PT2, PT3, PT4 | PT1 | |
 | gyro_notch1_hz | Center frequency for a notch filter placed on the gyro. A value of 0 disables the filter. | 0-4000 | 0 | Hz |
 | gyro_notch1_cutoff | Cutoff frequency for the gyro notch filter. | 0-4000 | 0 | Hz |
