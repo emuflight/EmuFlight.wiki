@@ -3,7 +3,7 @@
 ## List of all the cli parameters in EmuFlight 1.0.0 (Incomplete as of 2022; Work In Progress)
 
 | Parameter Name | Parameter Description | Min/Max/Table | Default | Units |
-|----------------|-----------------------|---------------|---------|-------|
+|---|---|---|---|---|
 | gyro_hardware_lpf | Filter that the gyro hardware produces. Normal is suggested. | NORMAL, EXPERIMENTAL | NORMAL | |
 | gyro_high_range | Increases the max DPS that your gyro can read. Only works for some gyros. (list those later) | ON, OFF | OFF |  |
 | gyro_lowpass_type | Filter order for the gyro lowpass filter. Higher orders have sharper cutoff. | PT1, PT2, PT3, PT4 | PT1 | |
