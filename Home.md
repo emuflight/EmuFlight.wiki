@@ -3,11 +3,11 @@
 # Welcome to the EmuFlight Wiki
 * EmuFlight flightcode has unique methods and characteristics.
 * Free Open-Source Software for racing and freestyle drones.
-* Provided under General Public License (GPL) for use and modification in any way and without Warranty of any kind.
+* Provided under General Public License (GPL) for reuse and modification in any way and without Warranty of any kind.
 
 ## News
-* New to EmuFlight and just want to get started? See the [Installation Section](Installing-EmuFlight).
-* Feature listing per firmware milestone are in the [What is EmuFlight?](https://github.com/emuflight/EmuFlight/wiki/What-is-EmuFlight%3F) link.
+* New to EmuFlight and just want to get started? See [Installing-EmuFlight](Installing-EmuFlight).
+* Feature listing per firmware milestone are in the [What is EmuFlight?](What-is-EmuFlight%3F) link.
  
 ## In-Flux Defaults
 
