@@ -1,10 +1,10 @@
-# What is EmuFlight?
+# What is EmuFlight
 
-**Purpose of EmuFlight**
+## Purpose of EmuFlight
 
 EmuFlight is a fork of Betaflight with a focus on flight performance and ease of use. EmuFlight aims to better the drone racing and freestyle community in all aspects, including user support, documentation, software testing, and creating a healthy environment for developers and pilots. EmuFlight differs from Betaflight in flight code, methodology and purpose. Hardware support and general setup between EmuFlight and Betaflight continues to be near identical. EmuFlight stays up to date with the latest Betaflight merging almost all code changes, the main differences being related to flight code. For ease of use EmuFlight uses the Nemesis configurator which is another deviation from Betaflight. Due to the small development team of EmuFlight we don't have the development resources that Betaflight does, and as a result we share most our code and will improve as Betaflight improves. At some point in the future EmuFlight may deviate from Betaflight to a larger extent.
 
-**Origins**
+## Origins
 
 HelioRC, was a company that made unique flight controllers for racing/freestyle drones. Eventually HelioRC went out of business and stopped supporting any of their products, however, as a final gift they made all of their code opensource. EmuFlight was inspired by the work which HelioRC had done and created a fork of the now defunct software Butterflight, which was another fork of Betaflight, in the summer of 2019. One of the first things that EmuFlight added to the code was to port over some of the code that HelioRC had made and to begin updating the code HelioRC had made for their products. Since then EmuFlight has seen many changes from the first release version 0.1.0, in September of 2019, to the last Butterflight based version 0.4.0, in the summer of 2021.
 
