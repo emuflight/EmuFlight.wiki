@@ -6,7 +6,7 @@
 * Provided under General Public License (GPL) for use and modification in any way and without Warranty of any kind.
 
 ## News
-* New to EmuFlight and just want to get started? See the [Installation Section](https://github.com/emuflight/EmuFlight-Butter-Varient/wiki/Installing-EmuFlight).
+* New to EmuFlight and just want to get started? See the [Installation Section](Installing-EmuFlight).
 * Feature listing per firmware milestone are in the [What is EmuFlight?](https://github.com/emuflight/EmuFlight/wiki/What-is-EmuFlight%3F) link.
  
 ## In-Flux Defaults
