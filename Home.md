@@ -7,7 +7,7 @@
 
 ## News
 * New to EmuFlight and just want to get started? See [Installing-EmuFlight](Installing-EmuFlight).
-* Feature listing per firmware milestone are in the [What is EmuFlight?](What-is-EmuFlight%3F) link.
+* Feature listing per firmware milestone are in the [What is EmuFlight](What-is-EmuFlight) link.
  
 ## In-Flux Defaults
 
