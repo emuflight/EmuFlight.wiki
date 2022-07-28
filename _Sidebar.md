@@ -36,7 +36,7 @@
  - [Dynamic Filters](Dynamic-Filters)
 
 # FAQ and Issues
- - [Are you Helio/ButterFlight?](Are-you-Helio-or-ButterFlight%3F)
+ - [Is EmuFlight HelioRC/ButterFlight](Is-EmuFlight-HelioRC/ButterFlight)
  - [32k Gyro and PID Loops](32k)
  - [DJI compatibility](DJI)
  - [VTX PINIO User1 / Pit Mode](VTX-PINIO-User1)
