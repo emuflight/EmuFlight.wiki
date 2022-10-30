@@ -16,6 +16,8 @@ On a clean build, you need to select the correct UART your VTx is connected to a
 **Save and Reboot** and you are done setting up the Smart Audio or IRC Tramp. 
 (Note, not all VTx use TBS Smart Audio protocol, even though they say they are Smart Audio capable. In situations where everything is connected correctly and you still cannot get VTx settings to work, try switching to IRC Tramp in your Peripherals.)
 
+## OpenVTx
+
 _**Note**_: **OpenVTx** transmitters utilize both Smart Audio and IRC Tramp protocol. Emuflight works best with OpenVTx transmitters when UART peripheral is set to **IRC Tramp**. Running an OpenVTx transmitter on Smart Audio protocol with Emuflight may cause the Vtx to be locked in Pit Mode. Switching to IRC Tramp protocol should allow full functionality of your OpenVTx transmitter.
 
 ## CLI Commands
