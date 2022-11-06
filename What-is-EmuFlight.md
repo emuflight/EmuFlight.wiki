@@ -15,7 +15,7 @@ Moving forward EmuFlight has decided to rebase the code and take what was learne
 
 **What features does EmuFlight have that Betaflight does not?**
 * Feathered PIDs (previously Buttered PIDs, calculating the dterm using measurement which is smoother)
-* IMUF filtering on all flight controllers
+* [IMUF](https://github.com/emuflight/EmuFlight/wiki/Helio-Filtering) filtering on all flight controllers
 * i_decay (unique way of handling iTerm building during quick moves)
 * EmuBoost and BoostLimit (creates an enhanced nonlinear pid controller (better noise handling when tuned) changes stick feel more organically than feedforward)
 * EmuFlight uses different methods to calculate dTerm filtering than Betaflight (tuning dTerm and dTerm filters remains easier than before)
