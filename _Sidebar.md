@@ -6,6 +6,7 @@
  - [What is EmuFlight](What-is-EmuFlight)
  - [Why use EmuFlight](Why-use-EmuFlight)
  - [Helio Filtering](Helio-Filtering)
+ - [Tuning](Tuning)
 
 # Features
 
