@@ -10,4 +10,4 @@
 * 50 is an exact balance between both.
 
 
-***@QuickFlash Tip*** : dTerm from error (0) = FF+BF_dTerm. So the lower feathered is the more FF you have.
+***@QuickFlash Tip*** : dTerm from error = FF+BF_dTerm. So the lower feathered is the more FF you have.
