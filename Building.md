@@ -29,4 +29,6 @@ Note: This works with `git checkout [branch or commit]` also.
 
 ***
 
-@nerdCopter Tip: i like building with `make TARGETNAME --always-make` to make sure dependencies are rebuilt.
+@nerdCopter Tip: force full building: `make TARGETNAME --always-make`.
+
+@nerdCopter Tip: make all targets, showing only success and error: `clear ; make all --keep-going | grep -i 'Building\|error'`
