@@ -7,6 +7,7 @@
  - [Why use EmuFlight](Why-use-EmuFlight)
  - [Helio Filtering](Helio-Filtering)
  - [Tuning](Tuning)
+ - [Full Parameter List](Full-Parameter-List)
 
 # Features
 
